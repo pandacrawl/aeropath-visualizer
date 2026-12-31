@@ -4,7 +4,7 @@ AeroPath is a web visualizer implementing Dijkstra, A*, Weighted A and Greedy se
 
 ## Installation
 
-Click on index.html or go to (https://search.pandacrawl.dev).
+Click on index.html or go to [https://search.pandacrawl.dev].
 
 ## Usage
 
