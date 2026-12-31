@@ -1,0 +1,4407 @@
+{
+    "AAL": [
+        "Aalborg Airport",
+        "Aalborg",
+        "Denmark"
+    ],
+    "AAR": [
+        "Aarhus Airport",
+        "Aarhus",
+        "Denmark"
+    ],
+    "ABE": [
+        "Lehigh Valley International Airport",
+        "Allentown",
+        "United States"
+    ],
+    "ABQ": [
+        "Albuquerque International Sunport",
+        "Albuquerque",
+        "United States"
+    ],
+    "ABZ": [
+        "Aberdeen Dyce Airport",
+        "Aberdeen",
+        "United Kingdom"
+    ],
+    "ACF": [
+        "Brisbane Archerfield Airport",
+        "Brisbane",
+        "Australia"
+    ],
+    "ACI": [
+        "Alderney Airport",
+        "Alderney",
+        "Guernsey"
+    ],
+    "ACK": [
+        "Nantucket Memorial Airport",
+        "Nantucket",
+        "United States"
+    ],
+    "ACY": [
+        "Atlantic City International Airport",
+        "Atlantic City",
+        "United States"
+    ],
+    "ADK": [
+        "Adak Airport",
+        "Adak Island",
+        "United States"
+    ],
+    "ADL": [
+        "Adelaide International Airport",
+        "Adelaide",
+        "Australia"
+    ],
+    "ADS": [
+        "Addison Airport",
+        "Addison",
+        "United States"
+    ],
+    "ADW": [
+        "Joint Base Andrews",
+        "Camp Springs",
+        "United States"
+    ],
+    "AEP": [
+        "Jorge Newbery Airpark",
+        "Buenos Aires",
+        "Argentina"
+    ],
+    "AFW": [
+        "Fort Worth Alliance Airport",
+        "Fort Worth",
+        "United States"
+    ],
+    "AGB": [
+        "Augsburg Airport",
+        "Augsburg",
+        "Germany"
+    ],
+    "AGC": [
+        "Allegheny County Airport",
+        "Pittsburgh",
+        "United States"
+    ],
+    "AGH": [
+        "Ängelholm-Helsingborg Airport",
+        "Ängelholm",
+        "Sweden"
+    ],
+    "AGP": [
+        "Málaga Airport",
+        "Malaga",
+        "Spain"
+    ],
+    "AGS": [
+        "Augusta Regional At Bush Field",
+        "Bush Field",
+        "United States"
+    ],
+    "AKL": [
+        "Auckland International Airport",
+        "Auckland",
+        "New Zealand"
+    ],
+    "ALB": [
+        "Albany International Airport",
+        "Albany",
+        "United States"
+    ],
+    "ALC": [
+        "Alicante International Airport",
+        "Alicante",
+        "Spain"
+    ],
+    "ALL": [
+        "Villanova D'Albenga International Airport",
+        "Albenga",
+        "Italy"
+    ],
+    "ALW": [
+        "Walla Walla Regional Airport",
+        "Walla Walla",
+        "United States"
+    ],
+    "AMS": [
+        "Amsterdam Airport Schiphol",
+        "Amsterdam",
+        "Netherlands"
+    ],
+    "AMZ": [
+        "Ardmore Airport",
+        "Ardmore",
+        "New Zealand"
+    ],
+    "ANC": [
+        "Ted Stevens Anchorage International Airport",
+        "Anchorage",
+        "United States"
+    ],
+    "ANP": [
+        "Lee Airport",
+        "Annapolis",
+        "United States"
+    ],
+    "ANR": [
+        "Antwerp International Airport (Deurne)",
+        "Antwerp",
+        "Belgium"
+    ],
+    "AOI": [
+        "Ancona Falconara Airport",
+        "Ancona",
+        "Italy"
+    ],
+    "AOJ": [
+        "Aomori Airport",
+        "Aomori",
+        "Japan"
+    ],
+    "APA": [
+        "Centennial Airport",
+        "Denver",
+        "United States"
+    ],
+    "APF": [
+        "Naples Municipal Airport",
+        "Naples",
+        "United States"
+    ],
+    "APN": [
+        "Alpena County Regional Airport",
+        "Alpena",
+        "United States"
+    ],
+    "ARB": [
+        "Ann Arbor Municipal Airport",
+        "Ann Arbor",
+        "United States"
+    ],
+    "ARN": [
+        "Stockholm-Arlanda Airport",
+        "Stockholm",
+        "Sweden"
+    ],
+    "ART": [
+        "Watertown International Airport",
+        "Watertown",
+        "United States"
+    ],
+    "ATH": [
+        "Eleftherios Venizelos International Airport",
+        "Athens",
+        "Greece"
+    ],
+    "ATL": [
+        "Hartsfield Jackson Atlanta International Airport",
+        "Atlanta",
+        "United States"
+    ],
+    "ATW": [
+        "Appleton International Airport",
+        "Appleton",
+        "United States"
+    ],
+    "AUA": [
+        "Queen Beatrix International Airport",
+        "Oranjestad",
+        "Aruba"
+    ],
+    "AUH": [
+        "Abu Dhabi International Airport",
+        "Abu Dhabi",
+        "United Arab Emirates"
+    ],
+    "AUO": [
+        "Auburn University Regional Airport",
+        "Auburn",
+        "United States"
+    ],
+    "AUR": [
+        "Aurillac Airport",
+        "Aurillac",
+        "France"
+    ],
+    "AUS": [
+        "Austin Bergstrom International Airport",
+        "Austin",
+        "United States"
+    ],
+    "AVL": [
+        "Asheville Regional Airport",
+        "Asheville",
+        "United States"
+    ],
+    "AVP": [
+        "Wilkes Barre Scranton International Airport",
+        "Scranton",
+        "United States"
+    ],
+    "AVR": [
+        "Alverca Air Base",
+        "Alverca",
+        "Portugal"
+    ],
+    "AVV": [
+        "Avalon Airport",
+        "Avalon",
+        "Australia"
+    ],
+    "AXD": [
+        "Dimokritos Airport",
+        "Alexandroupolis",
+        "Greece"
+    ],
+    "AZA": [
+        "Phoenix-Mesa-Gateway Airport",
+        "Mesa",
+        "United States"
+    ],
+    "AZI": [
+        "Bateen Airport",
+        "Abu Dhabi",
+        "United Arab Emirates"
+    ],
+    "BAB": [
+        "Beale Air Force Base",
+        "Marysville",
+        "United States"
+    ],
+    "BAF": [
+        "Westfield-Barnes Regional Airport",
+        "Westfield",
+        "United States"
+    ],
+    "BAH": [
+        "Bahrain International Airport",
+        "Bahrain",
+        "Bahrain"
+    ],
+    "BBX": [
+        "Wings Field",
+        "Philadelphia",
+        "United States"
+    ],
+    "BCM": [
+        "Bacău Airport",
+        "Bacau",
+        "Romania"
+    ],
+    "BCN": [
+        "Barcelona International Airport",
+        "Barcelona",
+        "Spain"
+    ],
+    "BDA": [
+        "L.F. Wade International International Airport",
+        "Bermuda",
+        "Bermuda"
+    ],
+    "BDL": [
+        "Bradley International Airport",
+        "Windsor Locks",
+        "United States"
+    ],
+    "BDR": [
+        "Igor I Sikorsky Memorial Airport",
+        "Stratford",
+        "United States"
+    ],
+    "BED": [
+        "Laurence G Hanscom Field",
+        "Bedford",
+        "United States"
+    ],
+    "BEG": [
+        "Belgrade Nikola Tesla Airport",
+        "Belgrade",
+        "Serbia"
+    ],
+    "BES": [
+        "Brest Bretagne Airport",
+        "Brest",
+        "France"
+    ],
+    "BEY": [
+        "Beirut Rafic Hariri International Airport",
+        "Beirut",
+        "Lebanon"
+    ],
+    "BFI": [
+        "Boeing Field King County International Airport",
+        "Seattle",
+        "United States"
+    ],
+    "BFS": [
+        "Belfast International Airport",
+        "Belfast",
+        "United Kingdom"
+    ],
+    "BGI": [
+        "Sir Grantley Adams International Airport",
+        "Bridgetown",
+        "Barbados"
+    ],
+    "BGM": [
+        "Greater Binghamton/Edwin A Link field",
+        "Binghamton",
+        "United States"
+    ],
+    "BGO": [
+        "Bergen Airport Flesland",
+        "Bergen",
+        "Norway"
+    ],
+    "BGY": [
+        "Il Caravaggio International Airport",
+        "Bergamo",
+        "Italy"
+    ],
+    "BHD": [
+        "George Best Belfast City Airport",
+        "Belfast",
+        "United Kingdom"
+    ],
+    "BHE": [
+        "Woodbourne Airport",
+        "Woodbourne",
+        "New Zealand"
+    ],
+    "BHM": [
+        "Birmingham-Shuttlesworth International Airport",
+        "Birmingham",
+        "United States"
+    ],
+    "BHS": [
+        "Bathurst Airport",
+        "Bathurst",
+        "Australia"
+    ],
+    "BHX": [
+        "Birmingham International Airport",
+        "Birmingham",
+        "United Kingdom"
+    ],
+    "BID": [
+        "Block Island State Airport",
+        "Block Island",
+        "United States"
+    ],
+    "BIQ": [
+        "Biarritz-Anglet-Bayonne Airport",
+        "Biarritz-bayonne",
+        "France"
+    ],
+    "BIS": [
+        "Bismarck Municipal Airport",
+        "Bismarck",
+        "United States"
+    ],
+    "BIX": [
+        "Keesler Air Force Base",
+        "Biloxi",
+        "United States"
+    ],
+    "BJC": [
+        "Rocky Mountain Metropolitan Airport",
+        "Broomfield-CO",
+        "United States"
+    ],
+    "BJP": [
+        "Estadual Arthur Siqueira Airport",
+        "Braganca Paulista",
+        "Brazil"
+    ],
+    "BJV": [
+        "Milas Bodrum International Airport",
+        "Bodrum",
+        "Turkey"
+    ],
+    "BJY": [
+        "Batajnica Air Base",
+        "Batajnica",
+        "Serbia"
+    ],
+    "BJZ": [
+        "Badajoz Airport",
+        "Badajoz",
+        "Spain"
+    ],
+    "BKI": [
+        "Kota Kinabalu International Airport",
+        "Kota Kinabalu",
+        "Malaysia"
+    ],
+    "BKK": [
+        "Suvarnabhumi Airport",
+        "Bangkok",
+        "Thailand"
+    ],
+    "BKL": [
+        "Burke Lakefront Airport",
+        "Cleveland",
+        "United States"
+    ],
+    "BLI": [
+        "Bellingham International Airport",
+        "Bellingham",
+        "United States"
+    ],
+    "BLL": [
+        "Billund Airport",
+        "Billund",
+        "Denmark"
+    ],
+    "BLQ": [
+        "Bologna Guglielmo Marconi Airport",
+        "Bologna",
+        "Italy"
+    ],
+    "BLR": [
+        "Kempegowda International Airport",
+        "Bangalore",
+        "India"
+    ],
+    "BMA": [
+        "Stockholm-Bromma Airport",
+        "Stockholm",
+        "Sweden"
+    ],
+    "BMG": [
+        "Monroe County Airport",
+        "Bloomington",
+        "United States"
+    ],
+    "BMI": [
+        "Central Illinois Regional Airport at Bloomington-Normal",
+        "Bloomington",
+        "United States"
+    ],
+    "BNA": [
+        "Nashville International Airport",
+        "Nashville",
+        "United States"
+    ],
+    "BNE": [
+        "Brisbane International Airport",
+        "Brisbane",
+        "Australia"
+    ],
+    "BNK": [
+        "Ballina Byron Gateway Airport",
+        "Ballina Byron Bay",
+        "Australia"
+    ],
+    "BOD": [
+        "Bordeaux-Mérignac Airport",
+        "Bordeaux",
+        "France"
+    ],
+    "BOG": [
+        "El Dorado International Airport",
+        "Bogota",
+        "Colombia"
+    ],
+    "BOH": [
+        "Bournemouth Airport",
+        "Bournemouth",
+        "United Kingdom"
+    ],
+    "BOI": [
+        "Boise Air Terminal/Gowen Field",
+        "Boise",
+        "United States"
+    ],
+    "BOO": [
+        "Bodø Airport",
+        "Bodo",
+        "Norway"
+    ],
+    "BOS": [
+        "General Edward Lawrence Logan International Airport",
+        "Boston",
+        "United States"
+    ],
+    "BQH": [
+        "London Biggin Hill Airport",
+        "Biggin Hill",
+        "United Kingdom"
+    ],
+    "BQN": [
+        "Rafael Hernandez Airport",
+        "Aguadilla",
+        "Puerto Rico"
+    ],
+    "BRD": [
+        "Brainerd Lakes Regional Airport",
+        "Brainerd",
+        "United States"
+    ],
+    "BRE": [
+        "Bremen Airport",
+        "Bremen",
+        "Germany"
+    ],
+    "BRI": [
+        "Bari Karol Wojtyła Airport",
+        "Bari",
+        "Italy"
+    ],
+    "BRQ": [
+        "Brno-Tuřany Airport",
+        "Brno",
+        "Czech Republic"
+    ],
+    "BRS": [
+        "Bristol Airport",
+        "Bristol",
+        "United Kingdom"
+    ],
+    "BRU": [
+        "Brussels Airport",
+        "Brussels",
+        "Belgium"
+    ],
+    "BSB": [
+        "Presidente Juscelino Kubistschek International Airport",
+        "Brasilia",
+        "Brazil"
+    ],
+    "BTH": [
+        "Hang Nadim International Airport",
+        "Batam",
+        "Indonesia"
+    ],
+    "BTR": [
+        "Baton Rouge Metropolitan Airport",
+        "Baton Rouge",
+        "United States"
+    ],
+    "BTS": [
+        "M. R. Štefánik Airport",
+        "Bratislava",
+        "Slovakia"
+    ],
+    "BUD": [
+        "Budapest Liszt Ferenc International Airport",
+        "Budapest",
+        "Hungary"
+    ],
+    "BUF": [
+        "Buffalo Niagara International Airport",
+        "Buffalo",
+        "United States"
+    ],
+    "BUR": [
+        "Bob Hope Airport",
+        "Burbank",
+        "United States"
+    ],
+    "BVA": [
+        "Paris Beauvais Tillé Airport",
+        "Beauvais",
+        "France"
+    ],
+    "BVY": [
+        "Beverly Municipal Airport",
+        "Beverly",
+        "United States"
+    ],
+    "BWE": [
+        "Braunschweig-Wolfsburg Airport",
+        "Braunschweig",
+        "Germany"
+    ],
+    "BWH": [
+        "Butterworth Airport",
+        "Butterworth",
+        "Malaysia"
+    ],
+    "BWI": [
+        "Baltimore/Washington International Thurgood Marshall Airport",
+        "Baltimore",
+        "United States"
+    ],
+    "BWN": [
+        "Brunei International Airport",
+        "Bandar Seri Begawan",
+        "Brunei"
+    ],
+    "BWU": [
+        "Sydney Bankstown Airport",
+        "Sydney",
+        "Australia"
+    ],
+    "BZG": [
+        "Bydgoszcz Ignacy Jan Paderewski Airport",
+        "Bydgoszcz",
+        "Poland"
+    ],
+    "BZO": [
+        "Bolzano Airport",
+        "Bolzano",
+        "Italy"
+    ],
+    "BZR": [
+        "Béziers-Vias Airport",
+        "Beziers",
+        "France"
+    ],
+    "CAT": [
+        "Cascais Airport",
+        "Cascais",
+        "Portugal"
+    ],
+    "CBG": [
+        "Cambridge Airport",
+        "Cambridge",
+        "United Kingdom"
+    ],
+    "CBR": [
+        "Canberra International Airport",
+        "Canberra",
+        "Australia"
+    ],
+    "CCR": [
+        "Buchanan Field",
+        "Concord",
+        "United States"
+    ],
+    "CCU": [
+        "Netaji Subhash Chandra Bose International Airport",
+        "Kolkata",
+        "India"
+    ],
+    "CDG": [
+        "Charles de Gaulle International Airport",
+        "Paris",
+        "France"
+    ],
+    "CDU": [
+        "Camden Airport",
+        "Camden",
+        "Australia"
+    ],
+    "CDW": [
+        "Essex County Airport",
+        "Caldwell",
+        "United States"
+    ],
+    "CEQ": [
+        "Cannes-Mandelieu Airport",
+        "Cannes",
+        "France"
+    ],
+    "CEW": [
+        "Bob Sikes Airport",
+        "Crestview",
+        "United States"
+    ],
+    "CFE": [
+        "Clermont-Ferrand Auvergne Airport",
+        "Clermont-Ferrand",
+        "France"
+    ],
+    "CFR": [
+        "Caen-Carpiquet Airport",
+        "Caen",
+        "France"
+    ],
+    "CFS": [
+        "Coffs Harbour Airport",
+        "Coff's Harbour",
+        "Australia"
+    ],
+    "CGH": [
+        "Congonhas Airport",
+        "Sao Paulo",
+        "Brazil"
+    ],
+    "CGN": [
+        "Cologne Bonn Airport",
+        "Cologne",
+        "Germany"
+    ],
+    "CGP": [
+        "Shah Amanat International Airport",
+        "Chittagong",
+        "Bangladesh"
+    ],
+    "CGZ": [
+        "Casa Grande Municipal Airport",
+        "Casa Grande",
+        "United States"
+    ],
+    "CHA": [
+        "Lovell Field",
+        "Chattanooga",
+        "United States"
+    ],
+    "CHC": [
+        "Christchurch International Airport",
+        "Christchurch",
+        "New Zealand"
+    ],
+    "CHF": [
+        "Jinhae Airbase/Airport (G-813/K-10)",
+        "Chinhae",
+        "South Korea"
+    ],
+    "CIA": [
+        "Ciampino–G. B. Pastine International Airport",
+        "Rome",
+        "Italy"
+    ],
+    "CLD": [
+        "Mc Clellan-Palomar Airport",
+        "Carlsbad",
+        "United States"
+    ],
+    "CLM": [
+        "William R Fairchild International Airport",
+        "Port Angeles",
+        "United States"
+    ],
+    "CLT": [
+        "Charlotte Douglas International Airport",
+        "Charlotte",
+        "United States"
+    ],
+    "CMH": [
+        "John Glenn Columbus International Airport",
+        "Columbus",
+        "United States"
+    ],
+    "CMN": [
+        "Mohammed V International Airport",
+        "Casablanca",
+        "Morocco"
+    ],
+    "CNO": [
+        "Chino Airport",
+        "Chino",
+        "United States"
+    ],
+    "CNX": [
+        "Chiang Mai International Airport",
+        "Chiang Mai",
+        "Thailand"
+    ],
+    "COF": [
+        "Patrick Air Force Base",
+        "Coco Beach",
+        "United States"
+    ],
+    "COK": [
+        "Cochin International Airport",
+        "Kochi",
+        "India"
+    ],
+    "COS": [
+        "City of Colorado Springs Municipal Airport",
+        "Colorado Springs",
+        "United States"
+    ],
+    "CPH": [
+        "Copenhagen Kastrup Airport",
+        "Copenhagen",
+        "Denmark"
+    ],
+    "CPT": [
+        "Cape Town International Airport",
+        "Cape Town",
+        "South Africa"
+    ],
+    "CRG": [
+        "Jacksonville Executive at Craig Airport",
+        "Jacksonville",
+        "United States"
+    ],
+    "CRK": [
+        "Diosdado Macapagal International Airport",
+        "Angeles City",
+        "Philippines"
+    ],
+    "CRL": [
+        "Brussels South Charleroi Airport",
+        "Charleroi",
+        "Belgium"
+    ],
+    "CSF": [
+        "Creil Air Base",
+        "Creil",
+        "France"
+    ],
+    "CSG": [
+        "Columbus Metropolitan Airport",
+        "Columbus",
+        "United States"
+    ],
+    "CTA": [
+        "Catania-Fontanarossa Airport",
+        "Catania",
+        "Italy"
+    ],
+    "CTH": [
+        "Chester County G O Carlson Airport",
+        "Coatesville",
+        "United States"
+    ],
+    "CTS": [
+        "New Chitose Airport",
+        "Sapporo",
+        "Japan"
+    ],
+    "CUN": [
+        "Cancún International Airport",
+        "Cancun",
+        "Mexico"
+    ],
+    "CVG": [
+        "Cincinnati Northern Kentucky International Airport",
+        "Cincinnati",
+        "United States"
+    ],
+    "CVO": [
+        "Corvallis Municipal Airport",
+        "Corvallis",
+        "United States"
+    ],
+    "CWL": [
+        "Cardiff International Airport",
+        "Cardiff",
+        "United Kingdom"
+    ],
+    "CYS": [
+        "Cheyenne Regional Jerry Olson Field",
+        "Cheyenne",
+        "United States"
+    ],
+    "DAA": [
+        "Davison Army Air Field",
+        "Fort Belvoir",
+        "United States"
+    ],
+    "DAB": [
+        "Daytona Beach International Airport",
+        "Daytona Beach",
+        "United States"
+    ],
+    "DAC": [
+        "Hazrat Shahjalal International Airport",
+        "Dhaka",
+        "Bangladesh"
+    ],
+    "DAL": [
+        "Dallas Love Field",
+        "Dallas",
+        "United States"
+    ],
+    "DAY": [
+        "James M Cox Dayton International Airport",
+        "Dayton",
+        "United States"
+    ],
+    "DCA": [
+        "Ronald Reagan Washington National Airport",
+        "Washington",
+        "United States"
+    ],
+    "DCM": [
+        "Castres-Mazamet Airport",
+        "Castres",
+        "France"
+    ],
+    "DEC": [
+        "Decatur Airport",
+        "Decatur",
+        "United States"
+    ],
+    "DED": [
+        "Dehradun Airport",
+        "Dehra Dun",
+        "India"
+    ],
+    "DEL": [
+        "Indira Gandhi International Airport",
+        "Delhi",
+        "India"
+    ],
+    "DEN": [
+        "Denver International Airport",
+        "Denver",
+        "United States"
+    ],
+    "DET": [
+        "Coleman A. Young Municipal Airport",
+        "Detroit",
+        "United States"
+    ],
+    "DFW": [
+        "Dallas Fort Worth International Airport",
+        "Dallas-Fort Worth",
+        "United States"
+    ],
+    "DHA": [
+        "King Abdulaziz Air Base",
+        "Dhahran",
+        "Saudi Arabia"
+    ],
+    "DHF": [
+        "Al Dhafra Air Base",
+        "Abu Dhabi",
+        "United Arab Emirates"
+    ],
+    "DHN": [
+        "Dothan Regional Airport",
+        "Dothan",
+        "United States"
+    ],
+    "DIA": [
+        "Doha International Airport",
+        "Doha",
+        "Qatar"
+    ],
+    "DLE": [
+        "Dole-Tavaux Airport",
+        "Dole",
+        "France"
+    ],
+    "DLM": [
+        "Dalaman International Airport",
+        "Dalaman",
+        "Turkey"
+    ],
+    "DME": [
+        "Domodedovo International Airport",
+        "Moscow",
+        "Russia"
+    ],
+    "DMK": [
+        "Don Mueang International Airport",
+        "Bangkok",
+        "Thailand"
+    ],
+    "DMM": [
+        "King Fahd International Airport",
+        "Dammam",
+        "Saudi Arabia"
+    ],
+    "DNL": [
+        "Daniel Field",
+        "Augusta",
+        "United States"
+    ],
+    "DNR": [
+        "Dinard-Pleurtuit-Saint-Malo Airport",
+        "Dinard",
+        "France"
+    ],
+    "DNV": [
+        "Vermilion Regional Airport",
+        "Danville",
+        "United States"
+    ],
+    "DOH": [
+        "Hamad International Airport",
+        "Doha",
+        "Qatar"
+    ],
+    "DOV": [
+        "Dover Air Force Base",
+        "Dover",
+        "United States"
+    ],
+    "DPA": [
+        "Dupage Airport",
+        "West Chicago",
+        "United States"
+    ],
+    "DRS": [
+        "Dresden Airport",
+        "Dresden",
+        "Germany"
+    ],
+    "DTA": [
+        "Delta Municipal Airport",
+        "Delta",
+        "United States"
+    ],
+    "DTM": [
+        "Dortmund Airport",
+        "Dortmund",
+        "Germany"
+    ],
+    "DTW": [
+        "Detroit Metropolitan Wayne County Airport",
+        "Detroit",
+        "United States"
+    ],
+    "DUB": [
+        "Dublin Airport",
+        "Dublin",
+        "Ireland"
+    ],
+    "DUS": [
+        "Düsseldorf Airport",
+        "Duesseldorf",
+        "Germany"
+    ],
+    "DWC": [
+        "Al Maktoum International Airport",
+        "Dubai",
+        "United Arab Emirates"
+    ],
+    "DWH": [
+        "David Wayne Hooks Memorial Airport",
+        "Houston",
+        "United States"
+    ],
+    "DXB": [
+        "Dubai International Airport",
+        "Dubai",
+        "United Arab Emirates"
+    ],
+    "DXR": [
+        "Danbury Municipal Airport",
+        "Danbury",
+        "United States"
+    ],
+    "EAS": [
+        "San Sebastian Airport",
+        "San Sebastian",
+        "Spain"
+    ],
+    "EBJ": [
+        "Esbjerg Airport",
+        "Esbjerg",
+        "Denmark"
+    ],
+    "ECN": [
+        "Ercan International Airport",
+        "Nicosia",
+        "Cyprus"
+    ],
+    "EDF": [
+        "Elmendorf Air Force Base",
+        "Anchorage",
+        "United States"
+    ],
+    "EDI": [
+        "Edinburgh Airport",
+        "Edinburgh",
+        "United Kingdom"
+    ],
+    "EFD": [
+        "Ellington Airport",
+        "Houston",
+        "United States"
+    ],
+    "EGI": [
+        "Duke Field",
+        "Crestview",
+        "United States"
+    ],
+    "EIN": [
+        "Eindhoven Airport",
+        "Eindhoven",
+        "Netherlands"
+    ],
+    "EKT": [
+        "Eskilstuna Airport",
+        "Eskilstuna",
+        "Sweden"
+    ],
+    "ELM": [
+        "Elmira Corning Regional Airport",
+        "Elmira",
+        "United States"
+    ],
+    "EMA": [
+        "East Midlands Airport",
+        "East Midlands",
+        "United Kingdom"
+    ],
+    "EMT": [
+        "San Gabriel Valley Airport",
+        "El Monte",
+        "United States"
+    ],
+    "ENA": [
+        "Kenai Municipal Airport",
+        "Kenai",
+        "United States"
+    ],
+    "ERI": [
+        "Erie International Tom Ridge Field",
+        "Erie",
+        "United States"
+    ],
+    "ESD": [
+        "Orcas Island Airport",
+        "Eastsound",
+        "United States"
+    ],
+    "ESN": [
+        "Easton Newnam Field",
+        "Easton",
+        "United States"
+    ],
+    "ETS": [
+        "Enterprise Municipal Airport",
+        "Enterprise",
+        "United States"
+    ],
+    "ETZ": [
+        "Metz-Nancy-Lorraine Airport",
+        "Metz",
+        "France"
+    ],
+    "EUG": [
+        "Mahlon Sweet Field",
+        "Eugene",
+        "United States"
+    ],
+    "EWB": [
+        "New Bedford Regional Airport",
+        "New Bedford",
+        "United States"
+    ],
+    "EWR": [
+        "Newark Liberty International Airport",
+        "Newark",
+        "United States"
+    ],
+    "EXT": [
+        "Exeter International Airport",
+        "Exeter",
+        "United Kingdom"
+    ],
+    "EZE": [
+        "Ministro Pistarini International Airport",
+        "Buenos Aires",
+        "Argentina"
+    ],
+    "FAB": [
+        "Farnborough Airport",
+        "Farnborough",
+        "United Kingdom"
+    ],
+    "FAF": [
+        "Felker Army Air Field",
+        "Fort Eustis",
+        "United States"
+    ],
+    "FAO": [
+        "Faro Airport",
+        "Faro",
+        "Portugal"
+    ],
+    "FAR": [
+        "Hector International Airport",
+        "Fargo",
+        "United States"
+    ],
+    "FAY": [
+        "Fayetteville Regional Grannis Field",
+        "Fayetteville",
+        "United States"
+    ],
+    "FCM": [
+        "Flying Cloud Airport",
+        "Eden Prairie",
+        "United States"
+    ],
+    "FCO": [
+        "Leonardo da Vinci–Fiumicino Airport",
+        "Rome",
+        "Italy"
+    ],
+    "FDH": [
+        "Friedrichshafen Airport",
+        "Friedrichshafen",
+        "Germany"
+    ],
+    "FEL": [
+        "Fürstenfeldbruck Air Base",
+        "Fuerstenfeldbruck",
+        "Germany"
+    ],
+    "FKB": [
+        "Karlsruhe Baden-Baden Airport",
+        "Karlsruhe/Baden-Baden",
+        "Germany"
+    ],
+    "FLG": [
+        "Flagstaff Pulliam Airport",
+        "Flagstaff",
+        "United States"
+    ],
+    "FLL": [
+        "Fort Lauderdale Hollywood International Airport",
+        "Fort Lauderdale",
+        "United States"
+    ],
+    "FLR": [
+        "Peretola Airport",
+        "Florence",
+        "Italy"
+    ],
+    "FMM": [
+        "Memmingen Allgau Airport",
+        "Memmingen",
+        "Germany"
+    ],
+    "FMO": [
+        "Münster Osnabrück Airport",
+        "Munster",
+        "Germany"
+    ],
+    "FMY": [
+        "Page Field",
+        "Fort Myers",
+        "United States"
+    ],
+    "FNC": [
+        "Madeira Airport",
+        "Funchal",
+        "Portugal"
+    ],
+    "FNL": [
+        "Northern Colorado Regional Airport",
+        "Fort Collins",
+        "United States"
+    ],
+    "FNT": [
+        "Bishop International Airport",
+        "Flint",
+        "United States"
+    ],
+    "FOK": [
+        "Francis S Gabreski Airport",
+        "West Hampton Beach",
+        "United States"
+    ],
+    "FPR": [
+        "St Lucie County International Airport",
+        "Fort Pierce",
+        "United States"
+    ],
+    "FRA": [
+        "Frankfurt am Main Airport",
+        "Frankfurt",
+        "Germany"
+    ],
+    "FRD": [
+        "Friday Harbor Airport",
+        "Friday Harbor",
+        "United States"
+    ],
+    "FRG": [
+        "Republic Airport",
+        "Farmingdale",
+        "United States"
+    ],
+    "FRO": [
+        "Florø Airport",
+        "Floro",
+        "Norway"
+    ],
+    "FSD": [
+        "Joe Foss Field Airport",
+        "Sioux Falls",
+        "United States"
+    ],
+    "FTW": [
+        "Fort Worth Meacham International Airport",
+        "Fort Worth",
+        "United States"
+    ],
+    "FTY": [
+        "Fulton County Airport Brown Field",
+        "Atlanta",
+        "United States"
+    ],
+    "FUK": [
+        "Fukuoka Airport",
+        "Fukuoka",
+        "Japan"
+    ],
+    "FUL": [
+        "Fullerton Municipal Airport",
+        "Fullerton",
+        "United States"
+    ],
+    "FXE": [
+        "Fort Lauderdale Executive Airport",
+        "Fort Lauderdale",
+        "United States"
+    ],
+    "GCI": [
+        "Guernsey Airport",
+        "Guernsey",
+        "Guernsey"
+    ],
+    "GDN": [
+        "Gdańsk Lech Wałęsa Airport",
+        "Gdansk",
+        "Poland"
+    ],
+    "GEG": [
+        "Spokane International Airport",
+        "Spokane",
+        "United States"
+    ],
+    "GIB": [
+        "Gibraltar Airport",
+        "Gibraltar",
+        "Gibraltar"
+    ],
+    "GIS": [
+        "Gisborne Airport",
+        "Gisborne",
+        "New Zealand"
+    ],
+    "GLA": [
+        "Glasgow International Airport",
+        "Glasgow",
+        "United Kingdom"
+    ],
+    "GLH": [
+        "Mid Delta Regional Airport",
+        "Greenville",
+        "United States"
+    ],
+    "GMP": [
+        "Gimpo International Airport",
+        "Seoul",
+        "South Korea"
+    ],
+    "GMU": [
+        "Greenville Downtown Airport",
+        "Greenville",
+        "United States"
+    ],
+    "GNB": [
+        "Grenoble-Isère Airport",
+        "Grenoble",
+        "France"
+    ],
+    "GNV": [
+        "Gainesville Regional Airport",
+        "Gainesville",
+        "United States"
+    ],
+    "GOA": [
+        "Genoa Cristoforo Colombo Airport",
+        "Genoa",
+        "Italy"
+    ],
+    "GON": [
+        "Groton New London Airport",
+        "Groton CT",
+        "United States"
+    ],
+    "GOT": [
+        "Gothenburg-Landvetter Airport",
+        "Gothenborg",
+        "Sweden"
+    ],
+    "GPT": [
+        "Gulfport Biloxi International Airport",
+        "Gulfport",
+        "United States"
+    ],
+    "GRB": [
+        "Austin Straubel International Airport",
+        "Green Bay",
+        "United States"
+    ],
+    "GRI": [
+        "Central Nebraska Regional Airport",
+        "Grand Island",
+        "United States"
+    ],
+    "GRO": [
+        "Girona Airport",
+        "Gerona",
+        "Spain"
+    ],
+    "GRQ": [
+        "Eelde Airport",
+        "Groningen",
+        "Netherlands"
+    ],
+    "GRR": [
+        "Gerald R. Ford International Airport",
+        "Grand Rapids",
+        "United States"
+    ],
+    "GRU": [
+        "Guarulhos - Governador André Franco Montoro International Airport",
+        "Sao Paulo",
+        "Brazil"
+    ],
+    "GRZ": [
+        "Graz Airport",
+        "Graz",
+        "Austria"
+    ],
+    "GSJ": [
+        "San José Airport",
+        "San Jose",
+        "Guatemala"
+    ],
+    "GSO": [
+        "Piedmont Triad International Airport",
+        "Greensboro",
+        "United States"
+    ],
+    "GSP": [
+        "Greenville Spartanburg International Airport",
+        "Greenville",
+        "United States"
+    ],
+    "GUA": [
+        "La Aurora Airport",
+        "Guatemala City",
+        "Guatemala"
+    ],
+    "GVA": [
+        "Geneva Cointrin International Airport",
+        "Geneva",
+        "Switzerland"
+    ],
+    "GVL": [
+        "Lee Gilmer Memorial Airport",
+        "Gainesville",
+        "United States"
+    ],
+    "GYR": [
+        "Phoenix Goodyear Airport",
+        "Goodyear",
+        "United States"
+    ],
+    "GYY": [
+        "Gary Chicago International Airport",
+        "Gary",
+        "United States"
+    ],
+    "HAJ": [
+        "Hannover Airport",
+        "Hannover",
+        "Germany"
+    ],
+    "HAM": [
+        "Hamburg Airport",
+        "Hamburg",
+        "Germany"
+    ],
+    "HAN": [
+        "Noi Bai International Airport",
+        "Hanoi",
+        "Vietnam"
+    ],
+    "HAR": [
+        "Capital City Airport",
+        "Harrisburg",
+        "United States"
+    ],
+    "HAU": [
+        "Haugesund Airport",
+        "Haugesund",
+        "Norway"
+    ],
+    "HEL": [
+        "Helsinki Vantaa Airport",
+        "Helsinki",
+        "Finland"
+    ],
+    "HFD": [
+        "Hartford Brainard Airport",
+        "Hartford",
+        "United States"
+    ],
+    "HGR": [
+        "Hagerstown Regional Richard A Henson Field",
+        "Hagerstown",
+        "United States"
+    ],
+    "HHH": [
+        "Hilton Head Airport",
+        "Hilton Head Island",
+        "United States"
+    ],
+    "HHN": [
+        "Frankfurt-Hahn Airport",
+        "Hahn",
+        "Germany"
+    ],
+    "HHR": [
+        "Jack Northrop Field Hawthorne Municipal Airport",
+        "Hawthorne",
+        "United States"
+    ],
+    "HIF": [
+        "Hill Air Force Base",
+        "Ogden",
+        "United States"
+    ],
+    "HIJ": [
+        "Hiroshima Airport",
+        "Hiroshima",
+        "Japan"
+    ],
+    "HIW": [
+        "Hiroshimanishi Airport",
+        "Hiroshima",
+        "Japan"
+    ],
+    "HKD": [
+        "Hakodate Airport",
+        "Hakodate",
+        "Japan"
+    ],
+    "HKG": [
+        "Hong Kong International Airport",
+        "Hong Kong",
+        "Hong Kong"
+    ],
+    "HLA": [
+        "Lanseria Airport",
+        "Johannesburg",
+        "South Africa"
+    ],
+    "HLZ": [
+        "Hamilton International Airport",
+        "Hamilton",
+        "New Zealand"
+    ],
+    "HMO": [
+        "General Ignacio P. Garcia International Airport",
+        "Hermosillo",
+        "Mexico"
+    ],
+    "HND": [
+        "Tokyo Haneda International Airport",
+        "Tokyo",
+        "Japan"
+    ],
+    "HOB": [
+        "Lea County Regional Airport",
+        "Hobbs",
+        "United States"
+    ],
+    "HOF": [
+        "Al Ahsa Airport",
+        "Al-ahsa",
+        "Saudi Arabia"
+    ],
+    "HOM": [
+        "Homer Airport",
+        "Homer",
+        "United States"
+    ],
+    "HOU": [
+        "William P Hobby Airport",
+        "Houston",
+        "United States"
+    ],
+    "HPN": [
+        "Westchester County Airport",
+        "White Plains",
+        "United States"
+    ],
+    "HSH": [
+        "Henderson Executive Airport",
+        "Henderson",
+        "United States"
+    ],
+    "HSV": [
+        "Huntsville International Carl T Jones Field",
+        "Huntsville",
+        "United States"
+    ],
+    "HSZ": [
+        "Hsinchu Air Base",
+        "Hsinchu",
+        "Taiwan"
+    ],
+    "HUA": [
+        "Redstone Army Air Field",
+        "Redstone",
+        "United States"
+    ],
+    "HUY": [
+        "Humberside Airport",
+        "Humberside",
+        "United Kingdom"
+    ],
+    "HVN": [
+        "Tweed New Haven Airport",
+        "New Haven",
+        "United States"
+    ],
+    "HWD": [
+        "Hayward Executive Airport",
+        "Hayward",
+        "United States"
+    ],
+    "HWO": [
+        "North Perry Airport",
+        "Hollywood",
+        "United States"
+    ],
+    "HYA": [
+        "Barnstable Municipal Boardman Polando Field",
+        "Barnstable",
+        "United States"
+    ],
+    "IAD": [
+        "Washington Dulles International Airport",
+        "Washington",
+        "United States"
+    ],
+    "IAG": [
+        "Niagara Falls International Airport",
+        "Niagara Falls",
+        "United States"
+    ],
+    "IAH": [
+        "George Bush Intercontinental Houston Airport",
+        "Houston",
+        "United States"
+    ],
+    "IAS": [
+        "Iaşi Airport",
+        "Iasi",
+        "Romania"
+    ],
+    "IBZ": [
+        "Ibiza Airport",
+        "Ibiza",
+        "Spain"
+    ],
+    "ICN": [
+        "Incheon International Airport",
+        "Seoul",
+        "South Korea"
+    ],
+    "IDR": [
+        "Devi Ahilyabai Holkar Airport",
+        "Indore",
+        "India"
+    ],
+    "IEG": [
+        "Zielona Góra-Babimost Airport",
+        "Zielona Gora",
+        "Poland"
+    ],
+    "IGS": [
+        "Ingolstadt Manching Airport",
+        "Ingolstadt",
+        "Germany"
+    ],
+    "IKT": [
+        "Irkutsk Airport",
+        "Irkutsk",
+        "Russia"
+    ],
+    "ILG": [
+        "New Castle Airport",
+        "Wilmington",
+        "United States"
+    ],
+    "ILN": [
+        "Wilmington Airpark",
+        "Wilmington",
+        "United States"
+    ],
+    "IMM": [
+        "Immokalee Regional Airport",
+        "Immokalee ",
+        "United States"
+    ],
+    "IND": [
+        "Indianapolis International Airport",
+        "Indianapolis",
+        "United States"
+    ],
+    "INN": [
+        "Innsbruck Airport",
+        "Innsbruck",
+        "Austria"
+    ],
+    "INT": [
+        "Smith Reynolds Airport",
+        "Winston-salem",
+        "United States"
+    ],
+    "INV": [
+        "Inverness Airport",
+        "Inverness",
+        "United Kingdom"
+    ],
+    "IOM": [
+        "Isle of Man Airport",
+        "Isle Of Man",
+        "Isle of Man"
+    ],
+    "ISL": [
+        "Atatürk International Airport",
+        "Istanbul",
+        "Turkey"
+    ],
+    "ISM": [
+        "Kissimmee Gateway Airport",
+        "Kissimmee",
+        "United States"
+    ],
+    "ISP": [
+        "Long Island Mac Arthur Airport",
+        "Islip",
+        "United States"
+    ],
+    "IST": [
+        "Istanbul Airport",
+        "Istanbul",
+        "Turkey"
+    ],
+    "ITH": [
+        "Ithaca Tompkins Regional Airport",
+        "Ithaca",
+        "United States"
+    ],
+    "ITM": [
+        "Osaka International Airport",
+        "Osaka",
+        "Japan"
+    ],
+    "IVC": [
+        "Invercargill Airport",
+        "Invercargill",
+        "New Zealand"
+    ],
+    "IVR": [
+        "Inverell Airport",
+        "Inverell",
+        "Australia"
+    ],
+    "IWK": [
+        "Iwakuni Marine Corps Air Station",
+        "Iwakuni",
+        "Japan"
+    ],
+    "IXA": [
+        "Agartala Airport",
+        "Agartala",
+        "India"
+    ],
+    "IXB": [
+        "Bagdogra Airport",
+        "Baghdogra",
+        "India"
+    ],
+    "IXG": [
+        "Belgaum Airport",
+        "Belgaum",
+        "India"
+    ],
+    "IXR": [
+        "Birsa Munda Airport",
+        "Ranchi",
+        "India"
+    ],
+    "IXS": [
+        "Silchar Airport",
+        "Silchar",
+        "India"
+    ],
+    "JAD": [
+        "Perth Jandakot Airport",
+        "Perth",
+        "Australia"
+    ],
+    "JAI": [
+        "Jaipur International Airport",
+        "Jaipur",
+        "India"
+    ],
+    "JAN": [
+        "Jackson-Medgar Wiley Evers International Airport",
+        "Jackson",
+        "United States"
+    ],
+    "JAX": [
+        "Jacksonville International Airport",
+        "Jacksonville",
+        "United States"
+    ],
+    "JBQ": [
+        "La Isabela International Airport",
+        "La Isabela",
+        "Dominican Republic"
+    ],
+    "JCI": [
+        "New Century Aircenter Airport",
+        "Olathe",
+        "United States"
+    ],
+    "JER": [
+        "Jersey Airport",
+        "Jersey",
+        "Jersey"
+    ],
+    "JFK": [
+        "John F Kennedy International Airport",
+        "New York",
+        "United States"
+    ],
+    "JHB": [
+        "Senai International Airport",
+        "Johor Bahru",
+        "Malaysia"
+    ],
+    "JKL": [
+        "Kalymnos Airport",
+        "Kalymnos",
+        "Greece"
+    ],
+    "JMK": [
+        "Mikonos Airport",
+        "Mykonos",
+        "Greece"
+    ],
+    "JNB": [
+        "OR Tambo International Airport",
+        "Johannesburg",
+        "South Africa"
+    ],
+    "JOE": [
+        "Joensuu Airport",
+        "Joensuu",
+        "Finland"
+    ],
+    "JSI": [
+        "Skiathos Island National Airport",
+        "Skiathos",
+        "Greece"
+    ],
+    "JSR": [
+        "Jessore Airport",
+        "Jessore",
+        "Bangladesh"
+    ],
+    "JST": [
+        "John Murtha Johnstown Cambria County Airport",
+        "Johnstown",
+        "United States"
+    ],
+    "JSY": [
+        "Syros Airport",
+        "Syros Island",
+        "Greece"
+    ],
+    "KAJ": [
+        "Kajaani Airport",
+        "Kajaani",
+        "Finland"
+    ],
+    "KEF": [
+        "Keflavik International Airport",
+        "Keflavik",
+        "Iceland"
+    ],
+    "KEJ": [
+        "Kemerovo Airport",
+        "Kemorovo",
+        "Russia"
+    ],
+    "KGI": [
+        "Kalgoorlie Boulder Airport",
+        "Kalgoorlie",
+        "Australia"
+    ],
+    "KGS": [
+        "Kos Airport",
+        "Kos",
+        "Greece"
+    ],
+    "KHH": [
+        "Kaohsiung International Airport",
+        "Kaohsiung",
+        "Taiwan"
+    ],
+    "KIR": [
+        "Kerry Airport",
+        "Kerry",
+        "Ireland"
+    ],
+    "KIV": [
+        "Chişinău International Airport",
+        "Chisinau",
+        "Moldova"
+    ],
+    "KIX": [
+        "Kansai International Airport",
+        "Osaka",
+        "Japan"
+    ],
+    "KJK": [
+        "Wevelgem Airport",
+        "Kortrijk-vevelgem",
+        "Belgium"
+    ],
+    "KKJ": [
+        "Kitakyūshū Airport",
+        "Kitakyushu",
+        "Japan"
+    ],
+    "KLH": [
+        "Kolhapur Airport",
+        "Kolhapur",
+        "India"
+    ],
+    "KLR": [
+        "Kalmar Airport",
+        "Kalkmar",
+        "Sweden"
+    ],
+    "KOK": [
+        "Kokkola-Pietarsaari Airport",
+        "Kruunupyy",
+        "Finland"
+    ],
+    "KPO": [
+        "Pohang Airport (G-815/K-3)",
+        "Pohang",
+        "South Korea"
+    ],
+    "KRH": [
+        "Redhill Aerodrome",
+        "Redhill",
+        "United Kingdom"
+    ],
+    "KRK": [
+        "Kraków John Paul II International Airport",
+        "Krakow",
+        "Poland"
+    ],
+    "KRS": [
+        "Kristiansand Airport",
+        "Kristiansand",
+        "Norway"
+    ],
+    "KSC": [
+        "Košice Airport",
+        "Kosice",
+        "Slovakia"
+    ],
+    "KSN": [
+        "Kostanay West Airport",
+        "Kostanay",
+        "Kazakhstan"
+    ],
+    "KTW": [
+        "Katowice International Airport",
+        "Katowice",
+        "Poland"
+    ],
+    "KUF": [
+        "Kurumoch International Airport",
+        "Samara",
+        "Russia"
+    ],
+    "KUL": [
+        "Kuala Lumpur International Airport",
+        "Kuala Lumpur",
+        "Malaysia"
+    ],
+    "KUN": [
+        "Kaunas International Airport",
+        "Kaunas",
+        "Lithuania"
+    ],
+    "KUO": [
+        "Kuopio Airport",
+        "Kuopio",
+        "Finland"
+    ],
+    "KWI": [
+        "Kuwait International Airport",
+        "Kuwait",
+        "Kuwait"
+    ],
+    "KZN": [
+        "Kazan International Airport",
+        "Kazan",
+        "Russia"
+    ],
+    "LAF": [
+        "Purdue University Airport",
+        "Lafayette",
+        "United States"
+    ],
+    "LAL": [
+        "Lakeland Linder International Airport",
+        "Lakeland",
+        "United States"
+    ],
+    "LAR": [
+        "Laramie Regional Airport",
+        "Laramie",
+        "United States"
+    ],
+    "LAS": [
+        "McCarran International Airport",
+        "Las Vegas",
+        "United States"
+    ],
+    "LAW": [
+        "Lawton Fort Sill Regional Airport",
+        "Lawton",
+        "United States"
+    ],
+    "LAX": [
+        "Los Angeles International Airport",
+        "Los Angeles",
+        "United States"
+    ],
+    "LBA": [
+        "Leeds Bradford Airport",
+        "Leeds",
+        "United Kingdom"
+    ],
+    "LBB": [
+        "Lubbock Preston Smith International Airport",
+        "Lubbock",
+        "United States"
+    ],
+    "LBG": [
+        "Paris-Le Bourget Airport",
+        "Paris",
+        "France"
+    ],
+    "LBU": [
+        "Labuan Airport",
+        "Labuan",
+        "Malaysia"
+    ],
+    "LCA": [
+        "Larnaca International Airport",
+        "Larnaca",
+        "Cyprus"
+    ],
+    "LCJ": [
+        "Łódź Władysław Reymont Airport",
+        "Lodz",
+        "Poland"
+    ],
+    "LCK": [
+        "Rickenbacker International Airport",
+        "Columbus",
+        "United States"
+    ],
+    "LCY": [
+        "London City Airport",
+        "London",
+        "United Kingdom"
+    ],
+    "LDE": [
+        "Tarbes-Lourdes-Pyrénées Airport",
+        "Tarbes",
+        "France"
+    ],
+    "LDJ": [
+        "Linden Airport",
+        "Linden",
+        "United States"
+    ],
+    "LEB": [
+        "Lebanon Municipal Airport",
+        "Lebanon",
+        "United States"
+    ],
+    "LEH": [
+        "Le Havre Octeville Airport",
+        "Le Havre",
+        "France"
+    ],
+    "LEJ": [
+        "Leipzig/Halle Airport",
+        "Leipzig",
+        "Germany"
+    ],
+    "LEY": [
+        "Lelystad Airport",
+        "Lelystad",
+        "Netherlands"
+    ],
+    "LFI": [
+        "Langley Air Force Base",
+        "Hampton",
+        "United States"
+    ],
+    "LFT": [
+        "Lafayette Regional Airport",
+        "Lafayette",
+        "United States"
+    ],
+    "LGA": [
+        "La Guardia Airport",
+        "New York",
+        "United States"
+    ],
+    "LGB": [
+        "Long Beach /Daugherty Field/ Airport",
+        "Long Beach",
+        "United States"
+    ],
+    "LGG": [
+        "Liège Airport",
+        "Liege",
+        "Belgium"
+    ],
+    "LGW": [
+        "London Gatwick Airport",
+        "London",
+        "United Kingdom"
+    ],
+    "LHR": [
+        "London Heathrow Airport",
+        "London",
+        "United Kingdom"
+    ],
+    "LIL": [
+        "Lille-Lesquin Airport",
+        "Lille",
+        "France"
+    ],
+    "LIN": [
+        "Milano Linate Airport",
+        "Milan",
+        "Italy"
+    ],
+    "LIS": [
+        "Humberto Delgado Airport (Lisbon Portela Airport)",
+        "Lisbon",
+        "Portugal"
+    ],
+    "LIT": [
+        "Bill & Hillary Clinton National Airport/Adams Field",
+        "Little Rock",
+        "United States"
+    ],
+    "LJU": [
+        "Ljubljana Jože Pučnik Airport",
+        "Ljubljana",
+        "Slovenia"
+    ],
+    "LKO": [
+        "Chaudhary Charan Singh International Airport",
+        "Lucknow",
+        "India"
+    ],
+    "LLY": [
+        "South Jersey Regional Airport",
+        "Mount Holly",
+        "United States"
+    ],
+    "LNA": [
+        "Palm Beach County Park Airport",
+        "West Palm Beach",
+        "United States"
+    ],
+    "LNK": [
+        "Lincoln Airport",
+        "Lincoln",
+        "United States"
+    ],
+    "LNN": [
+        "Willoughby Lost Nation Municipal Airport",
+        "Willoughby",
+        "United States"
+    ],
+    "LNS": [
+        "Lancaster Airport",
+        "Lancaster",
+        "United States"
+    ],
+    "LNZ": [
+        "Linz Hörsching Airport",
+        "Linz",
+        "Austria"
+    ],
+    "LPI": [
+        "Linköping City Airport",
+        "Linkoeping",
+        "Sweden"
+    ],
+    "LPL": [
+        "Liverpool John Lennon Airport",
+        "Liverpool",
+        "United Kingdom"
+    ],
+    "LRS": [
+        "Leros Airport",
+        "Leros",
+        "Greece"
+    ],
+    "LSF": [
+        "Lawson Army Air Field (Fort Benning)",
+        "Fort Benning",
+        "United States"
+    ],
+    "LSV": [
+        "Nellis Air Force Base",
+        "Las Vegas",
+        "United States"
+    ],
+    "LTN": [
+        "London Luton Airport",
+        "London",
+        "United Kingdom"
+    ],
+    "LUK": [
+        "Cincinnati Municipal Airport Lunken Field",
+        "Cincinnati",
+        "United States"
+    ],
+    "LUX": [
+        "Luxembourg-Findel International Airport",
+        "Luxemburg",
+        "Luxembourg"
+    ],
+    "LVK": [
+        "Livermore Municipal Airport",
+        "Livermore",
+        "United States"
+    ],
+    "LWM": [
+        "Lawrence Municipal Airport",
+        "Lawrence",
+        "United States"
+    ],
+    "LWS": [
+        "Lewiston Nez Perce County Airport",
+        "Lewiston",
+        "United States"
+    ],
+    "LXS": [
+        "Limnos Airport",
+        "Limnos",
+        "Greece"
+    ],
+    "LYS": [
+        "Lyon Saint-Exupéry Airport",
+        "Lyon",
+        "France"
+    ],
+    "LZU": [
+        "Gwinnett County Briscoe Field",
+        "Lawrenceville",
+        "United States"
+    ],
+    "MAA": [
+        "Chennai International Airport",
+        "Madras",
+        "India"
+    ],
+    "MAD": [
+        "Adolfo Suárez Madrid–Barajas Airport",
+        "Madrid",
+        "Spain"
+    ],
+    "MAE": [
+        "Madera Municipal Airport",
+        "Madera",
+        "United States"
+    ],
+    "MAF": [
+        "Midland International Airport",
+        "Midland",
+        "United States"
+    ],
+    "MAH": [
+        "Menorca Airport",
+        "Menorca",
+        "Spain"
+    ],
+    "MAN": [
+        "Manchester Airport",
+        "Manchester",
+        "United Kingdom"
+    ],
+    "MAZ": [
+        "Eugenio Maria De Hostos Airport",
+        "Mayaguez",
+        "Puerto Rico"
+    ],
+    "MBW": [
+        "Melbourne Moorabbin Airport",
+        "Melbourne",
+        "Australia"
+    ],
+    "MCF": [
+        "Mac Dill Air Force Base",
+        "Tampa",
+        "United States"
+    ],
+    "MCI": [
+        "Kansas City International Airport",
+        "Kansas City",
+        "United States"
+    ],
+    "MCO": [
+        "Orlando International Airport",
+        "Orlando",
+        "United States"
+    ],
+    "MCY": [
+        "Sunshine Coast Airport",
+        "Maroochydore",
+        "Australia"
+    ],
+    "MDT": [
+        "Harrisburg International Airport",
+        "Harrisburg",
+        "United States"
+    ],
+    "MDW": [
+        "Chicago Midway International Airport",
+        "Chicago",
+        "United States"
+    ],
+    "MEA": [
+        "Macaé Airport",
+        "Macaé",
+        "Brazil"
+    ],
+    "MEB": [
+        "Melbourne Essendon Airport",
+        "Melbourne",
+        "Australia"
+    ],
+    "MEL": [
+        "Melbourne International Airport",
+        "Melbourne",
+        "Australia"
+    ],
+    "MEX": [
+        "Licenciado Benito Juarez International Airport",
+        "Mexico City",
+        "Mexico"
+    ],
+    "MFM": [
+        "Macau International Airport",
+        "Macau",
+        "Macau"
+    ],
+    "MFR": [
+        "Rogue Valley International Medford Airport",
+        "Medford",
+        "United States"
+    ],
+    "MGB": [
+        "Mount Gambier Airport",
+        "Mount Gambier",
+        "Australia"
+    ],
+    "MGJ": [
+        "Orange County Airport",
+        "Montgomery",
+        "United States"
+    ],
+    "MGL": [
+        "Mönchengladbach Airport",
+        "Moenchengladbach",
+        "Germany"
+    ],
+    "MGM": [
+        "Montgomery Regional (Dannelly Field) Airport",
+        "MONTGOMERY",
+        "United States"
+    ],
+    "MGY": [
+        "Dayton-Wright Brothers Airport",
+        "Dayton",
+        "United States"
+    ],
+    "MHR": [
+        "Sacramento Mather Airport",
+        "Sacramento",
+        "United States"
+    ],
+    "MHT": [
+        "Manchester-Boston Regional Airport",
+        "Manchester NH",
+        "United States"
+    ],
+    "MIA": [
+        "Miami International Airport",
+        "Miami",
+        "United States"
+    ],
+    "MIV": [
+        "Millville Municipal Airport",
+        "Millville",
+        "United States"
+    ],
+    "MJT": [
+        "Mytilene International Airport",
+        "Mytilini",
+        "Greece"
+    ],
+    "MKC": [
+        "Charles B. Wheeler Downtown Airport",
+        "Kansas City",
+        "United States"
+    ],
+    "MKE": [
+        "General Mitchell International Airport",
+        "Milwaukee",
+        "United States"
+    ],
+    "MKZ": [
+        "Malacca Airport",
+        "Malacca",
+        "Malaysia"
+    ],
+    "MLA": [
+        "Malta International Airport",
+        "Malta",
+        "Malta"
+    ],
+    "MLB": [
+        "Melbourne International Airport",
+        "Melbourne",
+        "United States"
+    ],
+    "MLI": [
+        "Quad City International Airport",
+        "Moline",
+        "United States"
+    ],
+    "MME": [
+        "Durham Tees Valley Airport",
+        "Teesside",
+        "United Kingdom"
+    ],
+    "MMK": [
+        "Murmansk Airport",
+        "Murmansk",
+        "Russia"
+    ],
+    "MMU": [
+        "Morristown Municipal Airport",
+        "Morristown",
+        "United States"
+    ],
+    "MMX": [
+        "Malmö Sturup Airport",
+        "Malmoe",
+        "Sweden"
+    ],
+    "MNL": [
+        "Ninoy Aquino International Airport",
+        "Manila",
+        "Philippines"
+    ],
+    "MNZ": [
+        "Manassas Regional Airport/Harry P. Davis Field",
+        "Manassas",
+        "United States"
+    ],
+    "MOZ": [
+        "Moorea Airport",
+        "Moorea",
+        "French Polynesia"
+    ],
+    "MPL": [
+        "Montpellier-Méditerranée Airport",
+        "Montpellier",
+        "France"
+    ],
+    "MQY": [
+        "Smyrna Airport",
+        "Smyrna",
+        "United States"
+    ],
+    "MRI": [
+        "Merrill Field",
+        "Anchorage",
+        "United States"
+    ],
+    "MRS": [
+        "Marseille Provence Airport",
+        "Marseille",
+        "France"
+    ],
+    "MRV": [
+        "Mineralnyye Vody Airport",
+        "Mineralnye Vody",
+        "Russia"
+    ],
+    "MRY": [
+        "Monterey Peninsula Airport",
+        "Monterey",
+        "United States"
+    ],
+    "MSC": [
+        "Falcon Field",
+        "Mesa",
+        "United States"
+    ],
+    "MSN": [
+        "Dane County Regional Truax Field",
+        "Madison",
+        "United States"
+    ],
+    "MSP": [
+        "Minneapolis-St Paul International/Wold-Chamberlain Airport",
+        "Minneapolis",
+        "United States"
+    ],
+    "MSQ": [
+        "Minsk National Airport",
+        "Minsk 2",
+        "Belarus"
+    ],
+    "MSS": [
+        "Massena International Richards Field",
+        "Massena",
+        "United States"
+    ],
+    "MST": [
+        "Maastricht Aachen Airport",
+        "Maastricht",
+        "Netherlands"
+    ],
+    "MSY": [
+        "Louis Armstrong New Orleans International Airport",
+        "New Orleans",
+        "United States"
+    ],
+    "MUC": [
+        "Munich Airport",
+        "Munich",
+        "Germany"
+    ],
+    "MUX": [
+        "Multan International Airport",
+        "Multan",
+        "Pakistan"
+    ],
+    "MVY": [
+        "Martha's Vineyard Airport",
+        "Vineyard Haven MA",
+        "United States"
+    ],
+    "MXP": [
+        "Malpensa International Airport",
+        "Milano",
+        "Italy"
+    ],
+    "MYJ": [
+        "Matsuyama Airport",
+        "Matsuyama",
+        "Japan"
+    ],
+    "MYV": [
+        "Yuba County Airport",
+        "Yuba City",
+        "United States"
+    ],
+    "MYY": [
+        "Miri Airport",
+        "Miri",
+        "Malaysia"
+    ],
+    "MZG": [
+        "Makung Airport",
+        "Makung",
+        "Taiwan"
+    ],
+    "MZJ": [
+        "Pinal Airpark",
+        "Marana",
+        "United States"
+    ],
+    "NCE": [
+        "Nice-Côte d'Azur Airport",
+        "Nice",
+        "France"
+    ],
+    "NCL": [
+        "Newcastle Airport",
+        "Newcastle",
+        "United Kingdom"
+    ],
+    "NCO": [
+        "Quonset State Airport",
+        "North Kingstown",
+        "United States"
+    ],
+    "NEW": [
+        "Lakefront Airport",
+        "New Orleans",
+        "United States"
+    ],
+    "NGO": [
+        "Chubu Centrair International Airport",
+        "Nagoya",
+        "Japan"
+    ],
+    "NGU": [
+        "Norfolk Naval Station (Chambers Field)",
+        "Norfolk",
+        "United States"
+    ],
+    "NHK": [
+        "Patuxent River Naval Air Station (Trapnell Field)",
+        "Patuxent River",
+        "United States"
+    ],
+    "NHT": [
+        "RAF Northolt",
+        "Northolt",
+        "United Kingdom"
+    ],
+    "NIP": [
+        "Jacksonville Naval Air Station (Towers Field)",
+        "Jacksonville",
+        "United States"
+    ],
+    "NKX": [
+        "Miramar Marine Corps Air Station - Mitscher Field",
+        "Miramar",
+        "United States"
+    ],
+    "NNA": [
+        "Kenitra Airport",
+        "Kentira",
+        "Morocco"
+    ],
+    "NOC": [
+        "Ireland West Knock Airport",
+        "Connaught",
+        "Ireland"
+    ],
+    "NOZ": [
+        "Spichenkovo Airport",
+        "Novokuznetsk",
+        "Russia"
+    ],
+    "NPE": [
+        "Hawke's Bay Airport",
+        "NAPIER",
+        "New Zealand"
+    ],
+    "NQY": [
+        "Newquay Cornwall Airport",
+        "Newquai",
+        "United Kingdom"
+    ],
+    "NRN": [
+        "Weeze Airport",
+        "Weeze",
+        "Germany"
+    ],
+    "NRT": [
+        "Narita International Airport",
+        "Tokyo",
+        "Japan"
+    ],
+    "NTE": [
+        "Nantes Atlantique Airport",
+        "Nantes",
+        "France"
+    ],
+    "NTL": [
+        "Newcastle Airport",
+        "Newcastle",
+        "Australia"
+    ],
+    "NUE": [
+        "Nuremberg Airport",
+        "Nuernberg",
+        "Germany"
+    ],
+    "NUQ": [
+        "Moffett Federal Airfield",
+        "Mountain View",
+        "United States"
+    ],
+    "NWI": [
+        "Norwich International Airport",
+        "Norwich",
+        "United Kingdom"
+    ],
+    "NYO": [
+        "Stockholm Skavsta Airport",
+        "Stockholm",
+        "Sweden"
+    ],
+    "NZY": [
+        "North Island Naval Air Station-Halsey Field",
+        "San Diego",
+        "United States"
+    ],
+    "OAJ": [
+        "Albert J Ellis Airport",
+        "Jacksonville NC",
+        "United States"
+    ],
+    "OAK": [
+        "Metropolitan Oakland International Airport",
+        "Oakland",
+        "United States"
+    ],
+    "OAR": [
+        "Marina Municipal Airport",
+        "Fort Ord",
+        "United States"
+    ],
+    "OBE": [
+        "Okeechobee County Airport",
+        "Okeechobee",
+        "United States"
+    ],
+    "OBF": [
+        "Oberpfaffenhofen Airport",
+        "Oberpfaffenhofen",
+        "Germany"
+    ],
+    "OCF": [
+        "Ocala International Airport - Jim Taylor Field",
+        "Ocala",
+        "United States"
+    ],
+    "OFF": [
+        "Offutt Air Force Base",
+        "Omaha",
+        "United States"
+    ],
+    "OKC": [
+        "Will Rogers World Airport",
+        "Oklahoma City",
+        "United States"
+    ],
+    "OKD": [
+        "Okadama Airport",
+        "Sapporo",
+        "Japan"
+    ],
+    "OKJ": [
+        "Okayama Airport",
+        "Okayama",
+        "Japan"
+    ],
+    "OKO": [
+        "Yokota Air Base",
+        "Yokota",
+        "Japan"
+    ],
+    "OMA": [
+        "Eppley Airfield",
+        "Omaha",
+        "United States"
+    ],
+    "ONP": [
+        "Newport Municipal Airport",
+        "Newport",
+        "United States"
+    ],
+    "ONT": [
+        "Ontario International Airport",
+        "Ontario",
+        "United States"
+    ],
+    "OOL": [
+        "Gold Coast Airport",
+        "Coolangatta",
+        "Australia"
+    ],
+    "OPF": [
+        "Opa-locka Executive Airport",
+        "Miami",
+        "United States"
+    ],
+    "OPO": [
+        "Francisco de Sá Carneiro Airport",
+        "Porto",
+        "Portugal"
+    ],
+    "OPS": [
+        "Presidente João Batista Figueiredo Airport",
+        "Sinop",
+        "Brazil"
+    ],
+    "ORB": [
+        "Örebro Airport",
+        "Orebro",
+        "Sweden"
+    ],
+    "ORD": [
+        "Chicago O'Hare International Airport",
+        "Chicago",
+        "United States"
+    ],
+    "ORE": [
+        "Orléans-Bricy (BA 123) Air Base",
+        "Orleans",
+        "France"
+    ],
+    "ORF": [
+        "Norfolk International Airport",
+        "Norfolk",
+        "United States"
+    ],
+    "ORH": [
+        "Worcester Regional Airport",
+        "Worcester",
+        "United States"
+    ],
+    "ORK": [
+        "Cork Airport",
+        "Cork",
+        "Ireland"
+    ],
+    "ORL": [
+        "Orlando Executive Airport",
+        "Orlando",
+        "United States"
+    ],
+    "ORY": [
+        "Paris-Orly Airport",
+        "Paris",
+        "France"
+    ],
+    "OSD": [
+        "Åre Östersund Airport",
+        "Östersund",
+        "Sweden"
+    ],
+    "OSL": [
+        "Oslo Lufthavn",
+        "Oslo",
+        "Norway"
+    ],
+    "OSN": [
+        "Osan Air Base",
+        "Osan",
+        "South Korea"
+    ],
+    "OSR": [
+        "Ostrava Leos Janáček Airport",
+        "Ostrava",
+        "Czech Republic"
+    ],
+    "OST": [
+        "Ostend-Bruges International Airport",
+        "Ostend",
+        "Belgium"
+    ],
+    "OSU": [
+        "The Ohio State University Airport - Don Scott Field",
+        "Columbus",
+        "United States"
+    ],
+    "OTP": [
+        "Henri Coandă International Airport",
+        "Bucharest",
+        "Romania"
+    ],
+    "OUL": [
+        "Oulu Airport",
+        "Oulu",
+        "Finland"
+    ],
+    "OXR": [
+        "Oxnard Airport",
+        "Oxnard",
+        "United States"
+    ],
+    "OZP": [
+        "Moron Air Base",
+        "Sevilla",
+        "Spain"
+    ],
+    "PAC": [
+        "Marcos A. Gelabert International Airport",
+        "Panama",
+        "Panama"
+    ],
+    "PAD": [
+        "Paderborn Lippstadt Airport",
+        "Paderborn",
+        "Germany"
+    ],
+    "PAE": [
+        "Snohomish County (Paine Field) Airport",
+        "Everett",
+        "United States"
+    ],
+    "PAO": [
+        "Palo Alto Airport of Santa Clara County",
+        "Palo Alto",
+        "United States"
+    ],
+    "PBC": [
+        "Hermanos Serdán International Airport",
+        "Puebla",
+        "Mexico"
+    ],
+    "PBG": [
+        "Plattsburgh International Airport",
+        "Plattsburgh",
+        "United States"
+    ],
+    "PBI": [
+        "Palm Beach International Airport",
+        "West Palm Beach",
+        "United States"
+    ],
+    "PDK": [
+        "DeKalb Peachtree Airport",
+        "Atlanta",
+        "United States"
+    ],
+    "PDL": [
+        "João Paulo II Airport",
+        "Ponta Delgada",
+        "Portugal"
+    ],
+    "PDX": [
+        "Portland International Airport",
+        "Portland",
+        "United States"
+    ],
+    "PEN": [
+        "Penang International Airport",
+        "Penang",
+        "Malaysia"
+    ],
+    "PER": [
+        "Perth International Airport",
+        "Perth",
+        "Australia"
+    ],
+    "PGD": [
+        "Charlotte County Airport",
+        "Punta Gorda",
+        "United States"
+    ],
+    "PGF": [
+        "Perpignan-Rivesaltes (Llabanère) Airport",
+        "Perpignan",
+        "France"
+    ],
+    "PGV": [
+        "Pitt Greenville Airport",
+        "Greenville",
+        "United States"
+    ],
+    "PHF": [
+        "Newport News Williamsburg International Airport",
+        "Newport News",
+        "United States"
+    ],
+    "PHL": [
+        "Philadelphia International Airport",
+        "Philadelphia",
+        "United States"
+    ],
+    "PHN": [
+        "St Clair County International Airport",
+        "Port Huron",
+        "United States"
+    ],
+    "PHX": [
+        "Phoenix Sky Harbor International Airport",
+        "Phoenix",
+        "United States"
+    ],
+    "PIA": [
+        "General Wayne A. Downing Peoria International Airport",
+        "Peoria",
+        "United States"
+    ],
+    "PIE": [
+        "St Petersburg Clearwater International Airport",
+        "St. Petersburg",
+        "United States"
+    ],
+    "PIK": [
+        "Glasgow Prestwick Airport",
+        "Prestwick",
+        "United Kingdom"
+    ],
+    "PIS": [
+        "Poitiers-Biard Airport",
+        "Poitiers",
+        "France"
+    ],
+    "PIT": [
+        "Pittsburgh International Airport",
+        "Pittsburgh",
+        "United States"
+    ],
+    "PLO": [
+        "Port Lincoln Airport",
+        "Port Lincoln",
+        "Australia"
+    ],
+    "PLQ": [
+        "Palanga International Airport",
+        "Palanga",
+        "Lithuania"
+    ],
+    "PLS": [
+        "Providenciales Airport",
+        "Providenciales",
+        "Turks and Caicos Islands"
+    ],
+    "PMF": [
+        "Parma Airport",
+        "Parma",
+        "Italy"
+    ],
+    "PMI": [
+        "Palma De Mallorca Airport",
+        "Palma de Mallorca",
+        "Spain"
+    ],
+    "PMO": [
+        "Falcone–Borsellino Airport",
+        "Palermo",
+        "Italy"
+    ],
+    "PMR": [
+        "Palmerston North Airport",
+        "Palmerston North",
+        "New Zealand"
+    ],
+    "PNA": [
+        "Pamplona Airport",
+        "Pamplona",
+        "Spain"
+    ],
+    "PNE": [
+        "Northeast Philadelphia Airport",
+        "Philadelphia",
+        "United States"
+    ],
+    "PNS": [
+        "Pensacola Regional Airport",
+        "Pensacola",
+        "United States"
+    ],
+    "POC": [
+        "Brackett Field",
+        "La Verne",
+        "United States"
+    ],
+    "POZ": [
+        "Poznań-Ławica Airport",
+        "Poznan",
+        "Poland"
+    ],
+    "PPI": [
+        "Port Pirie Airport",
+        "",
+        "Australia"
+    ],
+    "PPT": [
+        "Faa'a International Airport",
+        "Papeete",
+        "French Polynesia"
+    ],
+    "PQQ": [
+        "Port Macquarie Airport",
+        "Port Macquarie",
+        "Australia"
+    ],
+    "PRC": [
+        "Ernest A. Love Field",
+        "Prescott",
+        "United States"
+    ],
+    "PRG": [
+        "Václav Havel Airport Prague",
+        "Prague",
+        "Czech Republic"
+    ],
+    "PSA": [
+        "Pisa International Airport",
+        "Pisa",
+        "Italy"
+    ],
+    "PSM": [
+        "Portsmouth International at Pease Airport",
+        "Portsmouth",
+        "United States"
+    ],
+    "PSP": [
+        "Palm Springs International Airport",
+        "Palm Springs",
+        "United States"
+    ],
+    "PTK": [
+        "Oakland County International Airport",
+        "Pontiac",
+        "United States"
+    ],
+    "PTY": [
+        "Tocumen International Airport",
+        "Panama City",
+        "Panama"
+    ],
+    "PUB": [
+        "Pueblo Memorial Airport",
+        "Pueblo",
+        "United States"
+    ],
+    "PUF": [
+        "Pau Pyrénées Airport",
+        "Pau",
+        "France"
+    ],
+    "PUJ": [
+        "Punta Cana International Airport",
+        "Punta Cana",
+        "Dominican Republic"
+    ],
+    "PUW": [
+        "Pullman Moscow Regional Airport",
+        "Pullman",
+        "United States"
+    ],
+    "PVD": [
+        "Theodore Francis Green State Airport",
+        "Providence",
+        "United States"
+    ],
+    "PVU": [
+        "Provo Municipal Airport",
+        "Provo",
+        "United States"
+    ],
+    "PWK": [
+        "Chicago Executive Airport",
+        "Chicago-Wheeling",
+        "United States"
+    ],
+    "PWM": [
+        "Portland International Jetport Airport",
+        "Portland",
+        "United States"
+    ],
+    "QEF": [
+        "Frankfurt-Egelsbach Airport",
+        "Egelsbach",
+        "Germany"
+    ],
+    "QPG": [
+        "Paya Lebar Air Base",
+        "Paya Lebar",
+        "Singapore"
+    ],
+    "QRA": [
+        "Rand Airport",
+        "Johannesburg",
+        "South Africa"
+    ],
+    "QXH": [
+        "Schönhagen Airport",
+        "Schoenhagen",
+        "Germany"
+    ],
+    "RAP": [
+        "Rapid City Regional Airport",
+        "Rapid City",
+        "United States"
+    ],
+    "RBA": [
+        "Rabat-Salé Airport",
+        "Rabat",
+        "Morocco"
+    ],
+    "RBD": [
+        "Dallas Executive Airport",
+        "Dallas",
+        "United States"
+    ],
+    "RBM": [
+        "Straubing Airport",
+        "Straubing",
+        "Germany"
+    ],
+    "RDP": [
+        "Kazi Nazrul Islam Airport",
+        "Durgapur",
+        "India"
+    ],
+    "RDU": [
+        "Raleigh Durham International Airport",
+        "Raleigh-durham",
+        "United States"
+    ],
+    "RDZ": [
+        "Rodez-Marcillac Airport",
+        "Rodez",
+        "France"
+    ],
+    "RFD": [
+        "Chicago Rockford International Airport",
+        "Rockford",
+        "United States"
+    ],
+    "RHO": [
+        "Diagoras Airport",
+        "Rhodos",
+        "Greece"
+    ],
+    "RHV": [
+        "Reid-Hillview Airport of Santa Clara County",
+        "San Jose",
+        "United States"
+    ],
+    "RIC": [
+        "Richmond International Airport",
+        "Richmond",
+        "United States"
+    ],
+    "RIV": [
+        "March ARB Airport",
+        "Riverside",
+        "United States"
+    ],
+    "RIX": [
+        "Riga International Airport",
+        "Riga",
+        "Latvia"
+    ],
+    "RKH": [
+        "Rock Hill - York County Airport",
+        "Rock Hill",
+        "United States"
+    ],
+    "RKV": [
+        "Reykjavik Airport",
+        "Reykjavik",
+        "Iceland"
+    ],
+    "RLG": [
+        "Rostock-Laage Airport",
+        "Laage",
+        "Germany"
+    ],
+    "RMQ": [
+        "Taichung Ching Chuang Kang Airport",
+        "Taichung",
+        "Taiwan"
+    ],
+    "RMS": [
+        "Ramstein Air Base",
+        "Ramstein",
+        "Germany"
+    ],
+    "RNB": [
+        "Ronneby Airport",
+        "Ronneby",
+        "Sweden"
+    ],
+    "RND": [
+        "Randolph Air Force Base",
+        "San Antonio",
+        "United States"
+    ],
+    "RNN": [
+        "Bornholm Airport",
+        "Ronne",
+        "Denmark"
+    ],
+    "RNO": [
+        "Reno Tahoe International Airport",
+        "Reno",
+        "United States"
+    ],
+    "RNS": [
+        "Rennes-Saint-Jacques Airport",
+        "Rennes",
+        "France"
+    ],
+    "ROA": [
+        "Roanoke–Blacksburg Regional Airport",
+        "Roanoke VA",
+        "United States"
+    ],
+    "ROC": [
+        "Greater Rochester International Airport",
+        "Rochester",
+        "United States"
+    ],
+    "ROT": [
+        "Rotorua Regional Airport",
+        "Rotorua",
+        "New Zealand"
+    ],
+    "RSU": [
+        "Yeosu Airport",
+        "Yeosu",
+        "South Korea"
+    ],
+    "RSW": [
+        "Southwest Florida International Airport",
+        "Fort Myers",
+        "United States"
+    ],
+    "RTM": [
+        "Rotterdam The Hague Airport",
+        "Rotterdam",
+        "Netherlands"
+    ],
+    "RTW": [
+        "Saratov Central Airport",
+        "Saratov",
+        "Russia"
+    ],
+    "RUH": [
+        "King Khaled International Airport",
+        "Riyadh",
+        "Saudi Arabia"
+    ],
+    "RUT": [
+        "Rutland - Southern Vermont Regional Airport",
+        "Rutland",
+        "United States"
+    ],
+    "RZE": [
+        "Rzeszów-Jasionka Airport",
+        "Rzeszow",
+        "Poland"
+    ],
+    "SAF": [
+        "Santa Fe Municipal Airport",
+        "Santa Fe",
+        "United States"
+    ],
+    "SAN": [
+        "San Diego International Airport",
+        "San Diego",
+        "United States"
+    ],
+    "SAT": [
+        "San Antonio International Airport",
+        "San Antonio",
+        "United States"
+    ],
+    "SAV": [
+        "Savannah Hilton Head International Airport",
+        "Savannah",
+        "United States"
+    ],
+    "SAW": [
+        "Sabiha Gökçen International Airport",
+        "Istanbul",
+        "Turkey"
+    ],
+    "SBA": [
+        "Santa Barbara Municipal Airport",
+        "Santa Barbara",
+        "United States"
+    ],
+    "SBD": [
+        "San Bernardino International Airport",
+        "San Bernardino",
+        "United States"
+    ],
+    "SBM": [
+        "Sheboygan County Memorial Airport",
+        "Sheboygan",
+        "United States"
+    ],
+    "SBN": [
+        "South Bend Regional Airport",
+        "South Bend",
+        "United States"
+    ],
+    "SBP": [
+        "San Luis County Regional Airport",
+        "San Luis Obispo",
+        "United States"
+    ],
+    "SBY": [
+        "Salisbury Ocean City Wicomico Regional Airport",
+        "Salisbury",
+        "United States"
+    ],
+    "SCF": [
+        "Scottsdale Airport",
+        "Scottsdale",
+        "United States"
+    ],
+    "SCK": [
+        "Stockton Metropolitan Airport",
+        "Stockton",
+        "United States"
+    ],
+    "SDF": [
+        "Louisville International Standiford Field",
+        "Louisville",
+        "United States"
+    ],
+    "SDJ": [
+        "Sendai Airport",
+        "Sendai",
+        "Japan"
+    ],
+    "SDK": [
+        "Sandakan Airport",
+        "Sandakan",
+        "Malaysia"
+    ],
+    "SDU": [
+        "Santos Dumont Airport",
+        "Rio De Janeiro",
+        "Brazil"
+    ],
+    "SDV": [
+        "Sde Dov Airport",
+        "Tel-aviv",
+        "Israel"
+    ],
+    "SDX": [
+        "Sedona Airport",
+        "Sedona",
+        "United States"
+    ],
+    "SEA": [
+        "Seattle Tacoma International Airport",
+        "Seattle",
+        "United States"
+    ],
+    "SEN": [
+        "Southend Airport",
+        "Southend",
+        "United Kingdom"
+    ],
+    "SFB": [
+        "Orlando Sanford International Airport",
+        "Sanford",
+        "United States"
+    ],
+    "SFO": [
+        "San Francisco International Airport",
+        "San Francisco",
+        "United States"
+    ],
+    "SFT": [
+        "Skellefteå Airport",
+        "Skelleftea",
+        "Sweden"
+    ],
+    "SFZ": [
+        "North Central State Airport",
+        "Smithfield",
+        "United States"
+    ],
+    "SGF": [
+        "Springfield Branson National Airport",
+        "Springfield",
+        "United States"
+    ],
+    "SGH": [
+        "Springfield-Beckley Municipal Airport",
+        "Springfield",
+        "United States"
+    ],
+    "SGR": [
+        "Sugar Land Regional Airport",
+        "Sugar Land",
+        "United States"
+    ],
+    "SHJ": [
+        "Sharjah International Airport",
+        "Sharjah",
+        "United Arab Emirates"
+    ],
+    "SHM": [
+        "Nanki Shirahama Airport",
+        "Nanki-shirahama",
+        "Japan"
+    ],
+    "SIG": [
+        "Fernando Luis Ribas Dominicci Airport",
+        "San Juan",
+        "Puerto Rico"
+    ],
+    "SIN": [
+        "Singapore Changi Airport",
+        "Singapore",
+        "Singapore"
+    ],
+    "SJC": [
+        "Norman Y. Mineta San Jose International Airport",
+        "San Jose",
+        "United States"
+    ],
+    "SJU": [
+        "Luis Munoz Marin International Airport",
+        "San Juan",
+        "Puerto Rico"
+    ],
+    "SKF": [
+        "Lackland Air Force Base",
+        "San Antonio",
+        "United States"
+    ],
+    "SKG": [
+        "Thessaloniki Macedonia International Airport",
+        "Thessaloniki",
+        "Greece"
+    ],
+    "SLC": [
+        "Salt Lake City International Airport",
+        "Salt Lake City",
+        "United States"
+    ],
+    "SLK": [
+        "Adirondack Regional Airport",
+        "Saranac Lake",
+        "United States"
+    ],
+    "SLV": [
+        "Shimla Airport",
+        "Shimla",
+        "India"
+    ],
+    "SMA": [
+        "Santa Maria Airport",
+        "Santa Maria (island)",
+        "Portugal"
+    ],
+    "SMF": [
+        "Sacramento International Airport",
+        "Sacramento",
+        "United States"
+    ],
+    "SMI": [
+        "Samos Airport",
+        "Samos",
+        "Greece"
+    ],
+    "SMO": [
+        "Santa Monica Municipal Airport",
+        "Santa Monica",
+        "United States"
+    ],
+    "SMX": [
+        "Santa Maria Pub/Capt G Allan Hancock Field",
+        "Santa Maria",
+        "United States"
+    ],
+    "SNA": [
+        "John Wayne Airport-Orange County Airport",
+        "Santa Ana",
+        "United States"
+    ],
+    "SNN": [
+        "Shannon Airport",
+        "Shannon",
+        "Ireland"
+    ],
+    "SNR": [
+        "Saint-Nazaire-Montoir Airport",
+        "St.-nazaire",
+        "France"
+    ],
+    "SOF": [
+        "Sofia Airport",
+        "Sofia",
+        "Bulgaria"
+    ],
+    "SOU": [
+        "Southampton Airport",
+        "Southampton",
+        "United Kingdom"
+    ],
+    "SPA": [
+        "Spartanburg Downtown Memorial Airport",
+        "Spartangurg",
+        "United States"
+    ],
+    "SPI": [
+        "Abraham Lincoln Capital Airport",
+        "Springfield",
+        "United States"
+    ],
+    "SQA": [
+        "Santa Ynez Airport",
+        "Santa Ynez",
+        "United States"
+    ],
+    "SQL": [
+        "San Carlos Airport",
+        "San Carlos",
+        "United States"
+    ],
+    "SRQ": [
+        "Sarasota Bradenton International Airport",
+        "Sarasota",
+        "United States"
+    ],
+    "SSF": [
+        "Stinson Municipal Airport",
+        "Stinson",
+        "United States"
+    ],
+    "STK": [
+        "Sterling Municipal Airport",
+        "Sterling",
+        "United States"
+    ],
+    "STL": [
+        "St Louis Lambert International Airport",
+        "St. Louis",
+        "United States"
+    ],
+    "STN": [
+        "London Stansted Airport",
+        "London",
+        "United Kingdom"
+    ],
+    "STP": [
+        "St Paul Downtown Holman Field",
+        "St. Paul",
+        "United States"
+    ],
+    "STR": [
+        "Stuttgart Airport",
+        "Stuttgart",
+        "Germany"
+    ],
+    "STS": [
+        "Charles M. Schulz Sonoma County Airport",
+        "Santa Rosa",
+        "United States"
+    ],
+    "STW": [
+        "Stavropol Shpakovskoye Airport",
+        "Stavropol",
+        "Russia"
+    ],
+    "SUA": [
+        "Witham Field",
+        "Stuart",
+        "United States"
+    ],
+    "SUS": [
+        "Spirit of St Louis Airport",
+        "Null",
+        "United States"
+    ],
+    "SUU": [
+        "Travis Air Force Base",
+        "Fairfield",
+        "United States"
+    ],
+    "SVD": [
+        "Argyle International Airport",
+        "Kingstown",
+        "Saint Vincent and the Grenadines"
+    ],
+    "SVG": [
+        "Stavanger Airport Sola",
+        "Stavanger",
+        "Norway"
+    ],
+    "SVN": [
+        "Hunter Army Air Field",
+        "Hunter Aaf",
+        "United States"
+    ],
+    "SVO": [
+        "Sheremetyevo International Airport",
+        "Moscow",
+        "Russia"
+    ],
+    "SVQ": [
+        "Sevilla Airport",
+        "Sevilla",
+        "Spain"
+    ],
+    "SVX": [
+        "Koltsovo Airport",
+        "Yekaterinburg",
+        "Russia"
+    ],
+    "SWF": [
+        "Stewart International Airport",
+        "Newburgh",
+        "United States"
+    ],
+    "SWO": [
+        "Stillwater Regional Airport",
+        "Stillwater",
+        "United States"
+    ],
+    "SWU": [
+        "Suwon Airport",
+        "Suwon",
+        "South Korea"
+    ],
+    "SXB": [
+        "Strasbourg Airport",
+        "Strasbourg",
+        "France"
+    ],
+    "SXF": [
+        "Berlin-Schönefeld Airport",
+        "Berlin",
+        "Germany"
+    ],
+    "SYD": [
+        "Sydney Kingsford Smith International Airport",
+        "Sydney",
+        "Australia"
+    ],
+    "SYR": [
+        "Syracuse Hancock International Airport",
+        "Syracuse",
+        "United States"
+    ],
+    "SYT": [
+        "Saint-Yan Airport",
+        "St.-yan",
+        "France"
+    ],
+    "SZB": [
+        "Sultan Abdul Aziz Shah International Airport",
+        "Kuala Lumpur",
+        "Malaysia"
+    ],
+    "SZG": [
+        "Salzburg Airport",
+        "Salzburg",
+        "Austria"
+    ],
+    "SZX": [
+        "Shenzhen Bao'an International Airport",
+        "Shenzhen",
+        "China"
+    ],
+    "SZY": [
+        "Olsztyn-Mazury Airport",
+        "Szczytno-Szymany",
+        "Poland"
+    ],
+    "SZZ": [
+        "\"Szczecin-Goleniów \"\"Solidarność\"\" Airport\"",
+        "Szczecin",
+        "Poland"
+    ],
+    "TAE": [
+        "Daegu Airport",
+        "Taegu",
+        "South Korea"
+    ],
+    "TAK": [
+        "Takamatsu Airport",
+        "Takamatsu",
+        "Japan"
+    ],
+    "TBS": [
+        "Tbilisi International Airport",
+        "Tbilisi",
+        "Georgia"
+    ],
+    "TEB": [
+        "Teterboro Airport",
+        "Teterboro",
+        "United States"
+    ],
+    "TIJ": [
+        "General Abelardo L. Rodríguez International Airport",
+        "Tijuana",
+        "Mexico"
+    ],
+    "TIR": [
+        "Tirupati Airport",
+        "Tirupeti",
+        "India"
+    ],
+    "TIU": [
+        "Timaru Airport",
+        "Timaru",
+        "New Zealand"
+    ],
+    "TJH": [
+        "Tajima Airport",
+        "Toyooka",
+        "Japan"
+    ],
+    "TKS": [
+        "Tokushima Airport/JMSDF Air Base",
+        "Tokushima",
+        "Japan"
+    ],
+    "TKU": [
+        "Turku Airport",
+        "Turku",
+        "Finland"
+    ],
+    "TLL": [
+        "Lennart Meri Tallinn Airport",
+        "Tallinn-ulemiste International",
+        "Estonia"
+    ],
+    "TLN": [
+        "Toulon-Hyères Airport",
+        "Hyeres",
+        "France"
+    ],
+    "TLS": [
+        "Toulouse-Blagnac Airport",
+        "Toulouse",
+        "France"
+    ],
+    "TLV": [
+        "Ben Gurion International Airport",
+        "Tel-aviv",
+        "Israel"
+    ],
+    "TMB": [
+        "Kendall-Tamiami Executive Airport",
+        "Kendall-tamiami",
+        "United States"
+    ],
+    "TMP": [
+        "Tampere-Pirkkala Airport",
+        "Tampere",
+        "Finland"
+    ],
+    "TNF": [
+        "Toussus-le-Noble Airport",
+        "Toussous-le-noble",
+        "France"
+    ],
+    "TOF": [
+        "Bogashevo Airport",
+        "Tomsk",
+        "Russia"
+    ],
+    "TOI": [
+        "Troy Municipal Airport at N Kenneth Campbell Field",
+        "Troy",
+        "United States"
+    ],
+    "TOJ": [
+        "Torrejón Airport",
+        "Madrid",
+        "Spain"
+    ],
+    "TOL": [
+        "Toledo Express Airport",
+        "Toledo",
+        "United States"
+    ],
+    "TPA": [
+        "Tampa International Airport",
+        "Tampa",
+        "United States"
+    ],
+    "TPE": [
+        "Taiwan Taoyuan International Airport",
+        "Taipei",
+        "Taiwan"
+    ],
+    "TPF": [
+        "Peter O Knight Airport",
+        "Tampa",
+        "United States"
+    ],
+    "TPP": [
+        "Cadete FAP Guillermo Del Castillo Paredes Airport",
+        "Tarapoto",
+        "Peru"
+    ],
+    "TRD": [
+        "Trondheim Airport Værnes",
+        "Trondheim",
+        "Norway"
+    ],
+    "TRF": [
+        "\"Sandefjord Airport",
+        " Torp\"",
+        "Sandefjord"
+    ],
+    "TRG": [
+        "Tauranga Airport",
+        "Tauranga",
+        "New Zealand"
+    ],
+    "TRN": [
+        "Turin Airport",
+        "Torino",
+        "Italy"
+    ],
+    "TRS": [
+        "Trieste–Friuli Venezia Giulia Airport",
+        "Ronchi De Legionari",
+        "Italy"
+    ],
+    "TRV": [
+        "Trivandrum International Airport",
+        "Trivandrum",
+        "India"
+    ],
+    "TSA": [
+        "Taipei Songshan Airport",
+        "Taipei",
+        "Taiwan"
+    ],
+    "TSF": [
+        "Treviso-Sant'Angelo Airport",
+        "Treviso",
+        "Italy"
+    ],
+    "TSR": [
+        "Timişoara Traian Vuia Airport",
+        "Timisoara",
+        "Romania"
+    ],
+    "TTN": [
+        "Trenton Mercer Airport",
+        "Trenton",
+        "United States"
+    ],
+    "TUL": [
+        "Tulsa International Airport",
+        "Tulsa",
+        "United States"
+    ],
+    "TUO": [
+        "Taupo Airport",
+        "Taupo",
+        "New Zealand"
+    ],
+    "TUS": [
+        "Tucson International Airport",
+        "Tucson",
+        "United States"
+    ],
+    "TYS": [
+        "McGhee Tyson Airport",
+        "Knoxville",
+        "United States"
+    ],
+    "UDD": [
+        "Bermuda Dunes Airport",
+        "Palm Springs",
+        "United States"
+    ],
+    "UGN": [
+        "Waukegan National Airport",
+        "Chicago",
+        "United States"
+    ],
+    "UIO": [
+        "Mariscal Sucre International Airport",
+        "Quito",
+        "Ecuador"
+    ],
+    "UKB": [
+        "Kobe Airport",
+        "Kobe",
+        "Japan"
+    ],
+    "ULV": [
+        "Ulyanovsk Baratayevka Airport",
+        "Ulyanovsk",
+        "Russia"
+    ],
+    "ULY": [
+        "Ulyanovsk East Airport",
+        "Ulyanovsk",
+        "Russia"
+    ],
+    "USA": [
+        "Concord-Padgett Regional Airport",
+        "Concord",
+        "United States"
+    ],
+    "USN": [
+        "Ulsan Airport",
+        "Ulsan",
+        "South Korea"
+    ],
+    "UST": [
+        "Northeast Florida Regional Airport",
+        "St. Augustine Airport",
+        "United States"
+    ],
+    "UTM": [
+        "Tunica Municipal Airport",
+        "Tunica",
+        "United States"
+    ],
+    "VBS": [
+        "Brescia Airport",
+        "Brescia",
+        "Italy"
+    ],
+    "VCE": [
+        "Venice Marco Polo Airport",
+        "Venice",
+        "Italy"
+    ],
+    "VCP": [
+        "Viracopos International Airport",
+        "Campinas",
+        "Brazil"
+    ],
+    "VGO": [
+        "Vigo Airport",
+        "Vigo",
+        "Spain"
+    ],
+    "VGT": [
+        "North Las Vegas Airport",
+        "Las Vegas",
+        "United States"
+    ],
+    "VIE": [
+        "Vienna International Airport",
+        "Vienna",
+        "Austria"
+    ],
+    "VII": [
+        "Vinh Airport",
+        "Vinh",
+        "Vietnam"
+    ],
+    "VIX": [
+        "Eurico de Aguiar Salles Airport",
+        "Vitoria",
+        "Brazil"
+    ],
+    "VIY": [
+        "Villacoublay-Vélizy (BA 107) Air Base",
+        "Villacoublay",
+        "France"
+    ],
+    "VKO": [
+        "Vnukovo International Airport",
+        "Moscow",
+        "Russia"
+    ],
+    "VNC": [
+        "Venice Municipal Airport",
+        "Venice",
+        "United States"
+    ],
+    "VNO": [
+        "Vilnius International Airport",
+        "Vilnius",
+        "Lithuania"
+    ],
+    "VNY": [
+        "Van Nuys Airport",
+        "Van Nuys",
+        "United States"
+    ],
+    "VOD": [
+        "Vodochody Airport",
+        "Vodochody",
+        "Czech Republic"
+    ],
+    "VQQ": [
+        "Cecil Airport",
+        "Jacksonville",
+        "United States"
+    ],
+    "VRB": [
+        "Vero Beach Regional Airport",
+        "Vero Beach",
+        "United States"
+    ],
+    "VRN": [
+        "Verona Villafranca Airport",
+        "Villafranca",
+        "Italy"
+    ],
+    "VVO": [
+        "Vladivostok International Airport",
+        "Vladivostok",
+        "Russia"
+    ],
+    "WAW": [
+        "Warsaw Chopin Airport",
+        "Warsaw",
+        "Poland"
+    ],
+    "WBW": [
+        "Wilkes Barre Wyoming Valley Airport",
+        "Wilkes-Barre",
+        "United States"
+    ],
+    "WHP": [
+        "Whiteman Airport",
+        "Los Angeles",
+        "United States"
+    ],
+    "WIE": [
+        "Wiesbaden Army Airfield",
+        "Wiesbaden",
+        "Germany"
+    ],
+    "WLG": [
+        "Wellington International Airport",
+        "Wellington",
+        "New Zealand"
+    ],
+    "WMB": [
+        "Warrnambool Airport",
+        "Warrnambool",
+        "Australia"
+    ],
+    "WMI": [
+        "Modlin Airport",
+        "Warsaw",
+        "Poland"
+    ],
+    "WOT": [
+        "Wang-an Airport",
+        "Wang An",
+        "Taiwan"
+    ],
+    "WRO": [
+        "Copernicus Wrocław Airport",
+        "Wroclaw",
+        "Poland"
+    ],
+    "WST": [
+        "Westerly State Airport",
+        "Washington County",
+        "United States"
+    ],
+    "WTZ": [
+        "Whitianga Airport",
+        "Whitianga",
+        "New Zealand"
+    ],
+    "XFW": [
+        "Hamburg-Finkenwerder Airport",
+        "Hamburg",
+        "Germany"
+    ],
+    "XJD": [
+        "Al Udeid Air Base",
+        "Doha",
+        "Qatar"
+    ],
+    "XNA": [
+        "Northwest Arkansas Regional Airport",
+        "Bentonville",
+        "United States"
+    ],
+    "XXN": [
+        "Riyadh Air Base",
+        "Riyadh",
+        "Saudi Arabia"
+    ],
+    "YCD": [
+        "Nanaimo Airport",
+        "Nanaimo",
+        "Canada"
+    ],
+    "YCM": [
+        "Niagara District Airport",
+        "Saint Catherines",
+        "Canada"
+    ],
+    "YDT": [
+        "Boundary Bay Airport",
+        "Boundary Bay",
+        "Canada"
+    ],
+    "YHM": [
+        "John C. Munro Hamilton International Airport",
+        "Hamilton",
+        "Canada"
+    ],
+    "YHU": [
+        "Montréal / Saint-Hubert Airport",
+        "Montreal",
+        "Canada"
+    ],
+    "YHZ": [
+        "Halifax / Stanfield International Airport",
+        "Halifax",
+        "Canada"
+    ],
+    "YIP": [
+        "Willow Run Airport",
+        "Detroit",
+        "United States"
+    ],
+    "YKA": [
+        "Kamloops Airport",
+        "Kamloops",
+        "Canada"
+    ],
+    "YKM": [
+        "Yakima Air Terminal McAllister Field",
+        "Yakima",
+        "United States"
+    ],
+    "YKZ": [
+        "Buttonville Municipal Airport",
+        "Toronto",
+        "Canada"
+    ],
+    "YMX": [
+        "Montreal International (Mirabel) Airport",
+        "Montreal",
+        "Canada"
+    ],
+    "YOW": [
+        "Ottawa Macdonald-Cartier International Airport",
+        "Ottawa",
+        "Canada"
+    ],
+    "YQB": [
+        "Quebec Jean Lesage International Airport",
+        "Quebec",
+        "Canada"
+    ],
+    "YQG": [
+        "Windsor Airport",
+        "Windsor",
+        "Canada"
+    ],
+    "YQQ": [
+        "Comox Airport",
+        "Comox",
+        "Canada"
+    ],
+    "YQY": [
+        "Sydney / J.A. Douglas McCurdy Airport",
+        "Sydney",
+        "Canada"
+    ],
+    "YSB": [
+        "Sudbury Airport",
+        "Sudbury",
+        "Canada"
+    ],
+    "YSH": [
+        "Smiths Falls-Montague (Russ Beach) Airport",
+        "Smiths Falls",
+        "Canada"
+    ],
+    "YTS": [
+        "Timmins/Victor M. Power",
+        "Timmins",
+        "Canada"
+    ],
+    "YTZ": [
+        "Billy Bishop Toronto City Centre Airport",
+        "Toronto",
+        "Canada"
+    ],
+    "YUL": [
+        "Montreal / Pierre Elliott Trudeau International Airport",
+        "Montreal",
+        "Canada"
+    ],
+    "YUY": [
+        "Rouyn Noranda Airport",
+        "Rouyn",
+        "Canada"
+    ],
+    "YVR": [
+        "Vancouver International Airport",
+        "Vancouver",
+        "Canada"
+    ],
+    "YWG": [
+        "Winnipeg / James Armstrong Richardson International Airport",
+        "Winnipeg",
+        "Canada"
+    ],
+    "YXE": [
+        "Saskatoon John G. Diefenbaker International Airport",
+        "Saskatoon",
+        "Canada"
+    ],
+    "YXU": [
+        "London Airport",
+        "London",
+        "Canada"
+    ],
+    "YXX": [
+        "Abbotsford Airport",
+        "Abbotsford",
+        "Canada"
+    ],
+    "YYB": [
+        "North Bay Jack Garland Airport",
+        "North Bay",
+        "Canada"
+    ],
+    "YYC": [
+        "Calgary International Airport",
+        "Calgary",
+        "Canada"
+    ],
+    "YYG": [
+        "Charlottetown Airport",
+        "Charlottetown",
+        "Canada"
+    ],
+    "YYJ": [
+        "Victoria International Airport",
+        "Victoria",
+        "Canada"
+    ],
+    "YYZ": [
+        "Lester B. Pearson International Airport",
+        "Toronto",
+        "Canada"
+    ],
+    "YZD": [
+        "Downsview Airport",
+        "Toronto",
+        "Canada"
+    ],
+    "ZAG": [
+        "Zagreb Airport",
+        "Zagreb",
+        "Croatia"
+    ],
+    "ZAZ": [
+        "Zaragoza Air Base",
+        "Zaragoza",
+        "Spain"
+    ],
+    "ZIA": [
+        "Zhukovsky International Airport",
+        "Ramenskoe",
+        "Russia"
+    ],
+    "ZRH": [
+        "Zürich Airport",
+        "Zurich",
+        "Switzerland"
+    ],
+    "ZYL": [
+        "Osmany International Airport",
+        "Sylhet Osmani",
+        "Bangladesh"
+    ]
+}

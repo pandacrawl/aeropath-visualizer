@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" href="./leaflet/leaflet.css">
+	<link rel="stylesheet" href="style.css">
+	<script src="./leaflet/leaflet-global.js"></script>
+</head>
+<body>
+	<aside id="sideBar">
+		<button id="toggleSidebar2" type="button">X</button>
+
+		<h1>TESTING</h1>
+		<br>
+    	<form id="routeForm">
+			<br>
+			<div>
+				<label for="point-A">ORIGIN:</label>
+				<input type="text" id="point-A" placeholder="IATA" minlength="3" maxlength="3" required>
+			</div>
+			<br>
+			<div>
+				<label for="point-B">DESTINATION:</label>
+				<input type="text" id="point-B" placeholder="IATA" minlength="3" maxlength="3" required>
+			</div>
+			<br>
+			<div>
+  				<input type="radio" id="alg-dijkstra" name="search" value="dijkstra">
+  				<label for="alg-dijkstra">Dijkstra</label>
+  				<br>
+
+  				<input type="radio" id="alg-astar" name="search" value="astar">
+  				<label for="alg-astar">A*</label>
+  				<br>
+
+  				<input type="radio" id="alg-astar-weighted" name="search" value="astar_weighted">
+  				<label for="alg-astar-weighted">A*Weighted</label>
+  				<br>
+
+  				<input type="radio" id="alg-greedy" name="search" value="greedy">
+  				<label for="alg-greedy">Greedy</label>
+				<br>
+				<br>
+				<label id="formulaDisplay">f(x) = no search selected </label>
+				<br>
+				<br>
+				<nav id="RunAll">	
+				<button id="btnRunAll">Show/Hide</button>
+				</nav>
+				<input id="Display" readonly>
+			</div>
+			
+    	</form>
+  	</aside>
+	<div id="map">
+		<button id="toggleSidebar" type="button">Hide Panel</button>
+		<nav id="ShowAll">	
+			<button id="btnShow">Show/Hide</button>
+		</nav>
+		<nav id="ShowRoute">	
+			<button id="btnShowRoute">Show/Hide</button>
+		</nav>
+		<nav id="ShowAllRoutes">	
+			<button id="btnShowAllRoutes">Show/Hide</button>
+		</nav>
+		<nav id="ShowExpanded">	
+			<button id="btnShowExpanded">Show/Hide</button>
+		</nav>
+		<nav id="ShowGenerated">	
+			<button id="btnShowGenerated">Show/Hide</button>
+		</nav>
+	
+	</div>
+	<script type="module" src="app.js"></script>
+</body>
+</html>
